@@ -1,0 +1,251 @@
+2025-05-02 17:42:24,241 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 17:42:24,241 - INFO - Starting analysis of tickers: AAPL, MSFT, AMZN, GOOGL, META
+2025-05-02 17:42:24,257 - INFO - No active positions
+2025-05-02 17:42:24,296 - INFO - Next candle check in 3 minutes and 24 seconds
+2025-05-02 17:42:29,278 - INFO - No active positions
+2025-05-02 17:42:34,311 - INFO - No active positions
+2025-05-02 17:42:39,343 - INFO - No active positions
+2025-05-02 17:42:44,376 - INFO - No active positions
+2025-05-02 17:42:49,410 - INFO - No active positions
+2025-05-02 17:42:54,427 - INFO - No active positions
+2025-05-02 17:42:59,478 - INFO - No active positions
+2025-05-02 17:43:04,511 - INFO - No active positions
+2025-05-02 17:43:09,546 - INFO - No active positions
+2025-05-02 17:43:14,579 - INFO - No active positions
+2025-05-02 17:43:19,612 - INFO - No active positions
+2025-05-02 17:43:24,647 - INFO - No active positions
+2025-05-02 17:43:29,664 - INFO - No active positions
+2025-05-02 17:43:34,714 - INFO - No active positions
+2025-05-02 17:43:39,732 - INFO - No active positions
+2025-05-02 17:43:44,766 - INFO - No active positions
+2025-05-02 17:43:49,799 - INFO - No active positions
+2025-05-02 17:43:54,817 - INFO - No active positions
+2025-05-02 17:43:59,847 - INFO - No active positions
+2025-05-02 17:44:04,870 - INFO - No active positions
+2025-05-02 17:44:09,903 - INFO - No active positions
+2025-05-02 17:44:14,936 - INFO - No active positions
+2025-05-02 17:44:19,975 - INFO - No active positions
+2025-05-02 17:44:25,003 - INFO - No active positions
+2025-05-02 17:44:30,040 - INFO - No active positions
+2025-05-02 17:44:35,072 - INFO - No active positions
+2025-05-02 17:44:40,106 - INFO - No active positions
+2025-05-02 17:44:45,137 - INFO - No active positions
+2025-05-02 17:44:50,173 - INFO - No active positions
+2025-05-02 17:44:55,205 - INFO - No active positions
+2025-05-02 17:45:00,239 - INFO - No active positions
+2025-05-02 17:45:00,306 - INFO - Candle complete at 17:45:00
+2025-05-02 17:45:00,310 - INFO - AAPL - HA Open: 205.76, HA Close: 205.74, HA High: 205.98, HA Low: 205.45
+2025-05-02 17:45:00,312 - INFO - MSFT - HA Open: 435.49, HA Close: 435.55, HA High: 435.98, HA Low: 435.24
+2025-05-02 17:45:00,314 - INFO - AMZN - HA Open: 188.68, HA Close: 188.73, HA High: 188.97, HA Low: 188.6
+2025-05-02 17:45:00,316 - INFO - GOOGL - HA Open: 163.66, HA Close: 163.68, HA High: 163.79, HA Low: 163.6
+2025-05-02 17:45:00,317 - INFO - META - HA Open: 593.43, HA Close: 593.34, HA High: 594.4, HA Low: 592.1
+2025-05-02 17:45:00,318 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 17:45:05,268 - INFO - No active positions
+2025-05-02 17:45:10,302 - INFO - No active positions
+2025-05-02 17:45:15,325 - INFO - No active positions
+2025-05-02 17:45:20,358 - INFO - No active positions
+2025-05-02 17:45:25,377 - INFO - No active positions
+2025-05-02 17:45:30,411 - INFO - No active positions
+2025-05-02 17:45:35,444 - INFO - No active positions
+2025-05-02 17:45:40,471 - INFO - No active positions
+2025-05-02 17:45:45,480 - INFO - No active positions
+2025-05-02 17:45:50,514 - INFO - No active positions
+2025-05-02 17:45:55,547 - INFO - No active positions
+2025-05-02 17:46:00,581 - INFO - No active positions
+2025-05-02 17:46:05,614 - INFO - No active positions
+2025-05-02 17:46:10,633 - INFO - No active positions
+2025-05-02 17:46:15,684 - INFO - No active positions
+2025-05-02 17:46:20,716 - INFO - No active positions
+2025-05-02 17:46:25,751 - INFO - No active positions
+2025-05-02 17:46:30,767 - INFO - No active positions
+2025-05-02 17:46:35,802 - INFO - No active positions
+2025-05-02 17:46:40,818 - INFO - No active positions
+2025-05-02 17:46:45,853 - INFO - No active positions
+2025-05-02 17:46:50,887 - INFO - No active positions
+2025-05-02 17:46:55,920 - INFO - No active positions
+2025-05-02 17:47:00,954 - INFO - No active positions
+2025-05-02 17:47:05,988 - INFO - No active positions
+2025-05-02 17:47:11,021 - INFO - No active positions
+2025-05-02 17:47:16,056 - INFO - No active positions
+2025-05-02 17:47:21,089 - INFO - No active positions
+2025-05-02 17:47:26,124 - INFO - No active positions
+2025-05-02 17:47:31,156 - INFO - No active positions
+2025-05-02 17:47:36,175 - INFO - No active positions
+2025-05-02 17:47:41,207 - INFO - No active positions
+2025-05-02 17:47:46,241 - INFO - No active positions
+2025-05-02 17:47:51,261 - INFO - No active positions
+2025-05-02 17:47:56,294 - INFO - No active positions
+2025-05-02 17:48:01,327 - INFO - No active positions
+2025-05-02 17:48:06,361 - INFO - No active positions
+2025-05-02 17:48:11,393 - INFO - No active positions
+2025-05-02 17:48:16,427 - INFO - No active positions
+2025-05-02 17:48:21,462 - INFO - No active positions
+2025-05-02 17:48:26,496 - INFO - No active positions
+2025-05-02 17:48:31,530 - INFO - No active positions
+2025-05-02 17:48:36,563 - INFO - No active positions
+2025-05-02 17:48:41,594 - INFO - No active positions
+2025-05-02 17:48:46,631 - INFO - No active positions
+2025-05-02 17:48:51,663 - INFO - No active positions
+2025-05-02 17:48:56,697 - INFO - No active positions
+2025-05-02 17:49:01,730 - INFO - No active positions
+2025-05-02 17:49:06,765 - INFO - No active positions
+2025-05-02 17:49:11,788 - INFO - No active positions
+2025-05-02 17:49:16,817 - INFO - No active positions
+2025-05-02 17:49:21,836 - INFO - No active positions
+2025-05-02 17:49:26,866 - INFO - No active positions
+2025-05-02 17:49:31,882 - INFO - No active positions
+2025-05-02 17:49:36,912 - INFO - No active positions
+2025-05-02 17:49:41,924 - INFO - No active positions
+2025-05-02 17:49:46,940 - INFO - No active positions
+2025-05-02 17:49:51,960 - INFO - No active positions
+2025-05-02 17:49:56,990 - INFO - No active positions
+2025-05-02 17:50:00,319 - INFO - Candle complete at 17:50:00
+2025-05-02 17:50:00,319 - INFO - AAPL - HA Open: 205.75, HA Close: 206.13, HA High: 206.58, HA Low: 205.75
+2025-05-02 17:50:00,319 - INFO - MSFT - HA Open: 435.52, HA Close: 435.52, HA High: 436.12, HA Low: 434.94
+2025-05-02 17:50:00,324 - INFO - AMZN - HA Open: 188.7, HA Close: 188.55, HA High: 188.77, HA Low: 188.33
+2025-05-02 17:50:00,327 - INFO - GOOGL - HA Open: 163.67, HA Close: 163.79, HA High: 163.97, HA Low: 163.56
+2025-05-02 17:50:00,328 - INFO - META - HA Open: 593.39, HA Close: 594.19, HA High: 595.18, HA Low: 592.81
+2025-05-02 17:50:00,329 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 17:50:02,026 - INFO - No active positions
+2025-05-02 17:50:07,042 - INFO - No active positions
+2025-05-02 17:50:12,077 - INFO - No active positions
+2025-05-02 17:50:17,096 - INFO - No active positions
+2025-05-02 17:50:22,129 - INFO - No active positions
+2025-05-02 17:50:27,162 - INFO - No active positions
+2025-05-02 17:50:32,190 - INFO - No active positions
+2025-05-02 17:50:37,215 - INFO - No active positions
+2025-05-02 17:50:42,232 - INFO - No active positions
+2025-05-02 17:50:47,251 - INFO - No active positions
+2025-05-02 17:50:52,284 - INFO - No active positions
+2025-05-02 17:50:57,302 - INFO - No active positions
+2025-05-02 17:51:02,320 - INFO - No active positions
+2025-05-02 17:51:07,338 - INFO - No active positions
+2025-05-02 17:51:12,356 - INFO - No active positions
+2025-05-02 17:51:17,401 - INFO - No active positions
+2025-05-02 17:51:22,425 - INFO - No active positions
+2025-05-02 17:51:27,441 - INFO - No active positions
+2025-05-02 17:51:32,473 - INFO - No active positions
+2025-05-02 17:51:37,494 - INFO - No active positions
+2025-05-02 17:51:42,532 - INFO - No active positions
+2025-05-02 17:51:47,563 - INFO - No active positions
+2025-05-02 17:51:52,598 - INFO - No active positions
+2025-05-02 17:51:57,629 - INFO - No active positions
+2025-05-02 17:52:02,649 - INFO - No active positions
+2025-05-02 17:52:07,680 - INFO - No active positions
+2025-05-02 17:52:12,699 - INFO - No active positions
+2025-05-02 17:52:17,717 - INFO - No active positions
+2025-05-02 17:52:22,751 - INFO - No active positions
+2025-05-02 17:52:27,784 - INFO - No active positions
+2025-05-02 17:52:32,819 - INFO - No active positions
+2025-05-02 17:52:37,850 - INFO - No active positions
+2025-05-02 17:52:42,878 - INFO - No active positions
+2025-05-02 17:52:47,917 - INFO - No active positions
+2025-05-02 17:52:52,951 - INFO - No active positions
+2025-05-02 17:52:57,985 - INFO - No active positions
+2025-05-02 17:53:03,019 - INFO - No active positions
+2025-05-02 17:53:08,054 - INFO - No active positions
+2025-05-02 17:53:13,086 - INFO - No active positions
+2025-05-02 17:53:18,121 - INFO - No active positions
+2025-05-02 17:53:23,154 - INFO - No active positions
+2025-05-02 17:53:28,188 - INFO - No active positions
+2025-05-02 17:53:33,222 - INFO - No active positions
+2025-05-02 17:53:38,255 - INFO - No active positions
+2025-05-02 17:53:43,289 - INFO - No active positions
+2025-05-02 17:53:48,322 - INFO - No active positions
+2025-05-02 17:53:53,356 - INFO - No active positions
+2025-05-02 17:53:58,389 - INFO - No active positions
+2025-05-02 17:54:03,422 - INFO - No active positions
+2025-05-02 17:54:08,442 - INFO - No active positions
+2025-05-02 17:54:13,475 - INFO - No active positions
+2025-05-02 17:54:18,509 - INFO - No active positions
+2025-05-02 17:54:23,532 - INFO - No active positions
+2025-05-02 17:54:28,552 - INFO - No active positions
+2025-05-02 17:54:33,575 - INFO - No active positions
+2025-05-02 17:54:38,607 - INFO - No active positions
+2025-05-02 17:54:43,636 - INFO - No active positions
+2025-05-02 17:54:48,669 - INFO - No active positions
+2025-05-02 17:54:53,694 - INFO - No active positions
+2025-05-02 17:54:58,733 - INFO - No active positions
+2025-05-02 17:55:00,342 - INFO - Candle complete at 17:55:00
+2025-05-02 17:55:00,342 - INFO - AAPL - HA Open: 205.94, HA Close: 205.73, HA High: 206.08, HA Low: 205.36
+2025-05-02 17:55:00,350 - INFO - MSFT - HA Open: 435.52, HA Close: 435.05, HA High: 435.69, HA Low: 434.46
+2025-05-02 17:55:00,352 - INFO - AMZN - HA Open: 188.62, HA Close: 188.5, HA High: 188.75, HA Low: 188.21
+2025-05-02 17:55:00,355 - INFO - GOOGL - HA Open: 163.73, HA Close: 164.0, HA High: 164.17, HA Low: 163.73
+2025-05-02 17:55:00,358 - INFO - META - HA Open: 593.79, HA Close: 595.68, HA High: 596.78, HA Low: 593.79
+2025-05-02 17:55:00,359 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 17:55:03,753 - INFO - No active positions
+2025-05-02 17:55:08,787 - INFO - No active positions
+2025-05-02 17:55:13,816 - INFO - No active positions
+2025-05-02 17:55:18,859 - INFO - No active positions
+2025-05-02 17:55:23,900 - INFO - No active positions
+2025-05-02 17:55:28,933 - INFO - No active positions
+2025-05-02 17:55:33,969 - INFO - No active positions
+2025-05-02 17:55:39,000 - INFO - No active positions
+2025-05-02 17:55:44,033 - INFO - No active positions
+2025-05-02 17:55:49,067 - INFO - No active positions
+2025-05-02 17:55:54,099 - INFO - No active positions
+2025-05-02 17:55:59,135 - INFO - No active positions
+2025-05-02 17:56:04,164 - INFO - No active positions
+2025-05-02 17:56:09,204 - INFO - No active positions
+2025-05-02 17:56:14,221 - INFO - No active positions
+2025-05-02 17:56:19,265 - INFO - No active positions
+2025-05-02 17:56:24,304 - INFO - No active positions
+2025-05-02 17:56:29,354 - INFO - No active positions
+2025-05-02 17:56:34,403 - INFO - No active positions
+2025-05-02 17:56:39,451 - INFO - No active positions
+2025-05-02 17:56:44,492 - INFO - No active positions
+2025-05-02 17:56:49,525 - INFO - No active positions
+2025-05-02 17:56:54,553 - INFO - No active positions
+2025-05-02 17:56:59,587 - INFO - No active positions
+2025-05-02 17:57:04,624 - INFO - No active positions
+2025-05-02 17:57:09,654 - INFO - No active positions
+2025-05-02 17:57:14,692 - INFO - No active positions
+2025-05-02 17:57:19,741 - INFO - No active positions
+2025-05-02 17:57:24,774 - INFO - No active positions
+2025-05-02 17:57:29,798 - INFO - No active positions
+2025-05-02 17:57:34,830 - INFO - No active positions
+2025-05-02 17:57:39,864 - INFO - No active positions
+2025-05-02 17:57:44,891 - INFO - No active positions
+2025-05-02 17:57:49,930 - INFO - No active positions
+2025-05-02 17:57:54,964 - INFO - No active positions
+2025-05-02 17:58:00,017 - INFO - No active positions
+2025-05-02 17:58:05,046 - INFO - No active positions
+2025-05-02 17:58:10,089 - INFO - No active positions
+2025-05-02 17:58:15,126 - INFO - No active positions
+2025-05-02 17:58:20,152 - INFO - No active positions
+2025-05-02 17:58:25,192 - INFO - No active positions
+2025-05-02 17:58:30,238 - INFO - No active positions
+2025-05-02 17:58:35,283 - INFO - No active positions
+2025-05-02 17:58:40,314 - INFO - No active positions
+2025-05-02 17:58:45,347 - INFO - No active positions
+2025-05-02 17:58:50,380 - INFO - No active positions
+2025-05-02 17:58:55,416 - INFO - No active positions
+2025-05-02 17:59:00,453 - INFO - No active positions
+2025-05-02 17:59:05,468 - INFO - No active positions
+2025-05-02 17:59:10,512 - INFO - No active positions
+2025-05-02 17:59:15,551 - INFO - No active positions
+2025-05-02 17:59:20,591 - INFO - No active positions
+2025-05-02 17:59:25,626 - INFO - No active positions
+2025-05-02 17:59:30,671 - INFO - No active positions
+2025-05-02 17:59:35,707 - INFO - No active positions
+2025-05-02 17:59:40,746 - INFO - No active positions
+2025-05-02 17:59:45,786 - INFO - No active positions
+2025-05-02 17:59:50,829 - INFO - No active positions
+2025-05-02 17:59:55,876 - INFO - No active positions
+2025-05-02 18:00:00,363 - INFO - Candle complete at 18:00:00
+2025-05-02 18:00:00,368 - INFO - AAPL - HA Open: 205.84, HA Close: 205.21, HA High: 205.84, HA Low: 204.77
+2025-05-02 18:00:00,373 - INFO - MSFT - HA Open: 435.28, HA Close: 435.05, HA High: 435.39, HA Low: 434.8
+2025-05-02 18:00:00,376 - INFO - AMZN - HA Open: 188.56, HA Close: 188.88, HA High: 189.15, HA Low: 188.54
+2025-05-02 18:00:00,378 - INFO - GOOGL - HA Open: 163.86, HA Close: 164.18, HA High: 164.3, HA Low: 163.86
+2025-05-02 18:00:00,380 - INFO - META - HA Open: 594.74, HA Close: 595.78, HA High: 596.5, HA Low: 594.5
+2025-05-02 18:00:00,382 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 18:00:00,912 - INFO - No active positions
+2025-05-02 18:00:05,938 - INFO - No active positions
+2025-05-02 18:00:10,994 - INFO - No active positions
+2025-05-02 18:00:16,036 - INFO - No active positions
+2025-05-02 18:00:21,069 - INFO - No active positions
+2025-05-02 18:00:26,097 - INFO - No active positions
+2025-05-02 18:00:31,132 - INFO - No active positions
+2025-05-02 18:00:36,172 - INFO - No active positions
+2025-05-02 18:00:41,191 - INFO - No active positions
+2025-05-02 18:00:46,233 - INFO - No active positions

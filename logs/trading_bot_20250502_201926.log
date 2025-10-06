@@ -1,0 +1,253 @@
+2025-05-02 20:19:26,805 - INFO - Algorithmic Trading Bot Starting...
+2025-05-02 20:19:26,805 - INFO - Connecting to Interactive Brokers Gateway...
+2025-05-02 20:19:26,805 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 20:19:26,805 - INFO - Starting analysis of tickers: NVDA, TSLA, AMZN, ARM, UBER, CCL, ORCL, COIN, CVX, PYPL, SCHW, SHOP, BABA, DIS, DAL
+2025-05-02 20:19:26,805 - WARNING - Insufficient historical data for NVDA. Data collection mode enabled.
+2025-05-02 20:19:26,820 - WARNING - Insufficient historical data for TSLA. Data collection mode enabled.
+2025-05-02 20:19:26,820 - WARNING - Insufficient historical data for AMZN. Data collection mode enabled.
+2025-05-02 20:19:26,820 - WARNING - Insufficient historical data for ARM. Data collection mode enabled.
+2025-05-02 20:19:26,827 - WARNING - Insufficient historical data for UBER. Data collection mode enabled.
+2025-05-02 20:19:26,832 - WARNING - Insufficient historical data for CCL. Data collection mode enabled.
+2025-05-02 20:19:26,833 - WARNING - Insufficient historical data for ORCL. Data collection mode enabled.
+2025-05-02 20:19:26,833 - WARNING - Insufficient historical data for COIN. Data collection mode enabled.
+2025-05-02 20:19:26,837 - WARNING - Insufficient historical data for CVX. Data collection mode enabled.
+2025-05-02 20:19:26,837 - WARNING - Insufficient historical data for PYPL. Data collection mode enabled.
+2025-05-02 20:19:26,837 - WARNING - Insufficient historical data for SCHW. Data collection mode enabled.
+2025-05-02 20:19:26,837 - WARNING - Insufficient historical data for SHOP. Data collection mode enabled.
+2025-05-02 20:19:26,846 - WARNING - Insufficient historical data for BABA. Data collection mode enabled.
+2025-05-02 20:19:26,848 - WARNING - Insufficient historical data for DIS. Data collection mode enabled.
+2025-05-02 20:19:26,848 - WARNING - Insufficient historical data for DAL. Data collection mode enabled.
+2025-05-02 20:19:26,880 - INFO - No active positions
+2025-05-02 20:19:26,969 - INFO - Next candle check in 1 minutes and 26 seconds
+2025-05-02 20:19:27,573 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 89604.78 to 89604
+2025-05-02 20:19:27,623 - INFO - SUCCESS: Historical data received for NVDA: 358 candles
+2025-05-02 20:19:27,676 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 48453.58 to 48453
+2025-05-02 20:19:27,695 - INFO - SUCCESS: Historical data received for TSLA: 358 candles
+2025-05-02 20:19:28,012 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 14643.91 to 14643
+2025-05-02 20:19:28,045 - INFO - SUCCESS: Historical data received for AMZN: 363 candles
+2025-05-02 20:19:28,228 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 876.85 to 876
+2025-05-02 20:19:28,259 - INFO - SUCCESS: Historical data received for ARM: 358 candles
+2025-05-02 20:19:28,530 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 5058.79 to 5058
+2025-05-02 20:19:28,551 - INFO - SUCCESS: Historical data received for UBER: 358 candles
+2025-05-02 20:19:28,661 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1827.33 to 1827
+2025-05-02 20:19:28,686 - INFO - SUCCESS: Historical data received for ORCL: 358 candles
+2025-05-02 20:19:28,703 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2286.41 to 2286
+2025-05-02 20:19:28,712 - INFO - SUCCESS: Historical data received for COIN: 358 candles
+2025-05-02 20:19:30,179 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 8113.98 to 8113
+2025-05-02 20:19:30,197 - INFO - SUCCESS: Historical data received for CCL: 358 candles
+2025-05-02 20:19:30,381 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1848.7 to 1848
+2025-05-02 20:19:30,414 - INFO - SUCCESS: Historical data received for CVX: 358 candles
+2025-05-02 20:19:30,632 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 7117.25 to 7117
+2025-05-02 20:19:30,663 - INFO - SUCCESS: Historical data received for PYPL: 358 candles
+2025-05-02 20:19:30,794 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1113.73 to 1113
+2025-05-02 20:19:30,819 - INFO - SUCCESS: Historical data received for SCHW: 358 candles
+2025-05-02 20:19:30,921 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2568.48 to 2568
+2025-05-02 20:19:31,019 - INFO - SUCCESS: Historical data received for SHOP: 358 candles
+2025-05-02 20:19:31,126 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 3782.71 to 3782
+2025-05-02 20:19:31,263 - INFO - SUCCESS: Historical data received for BABA: 358 candles
+2025-05-02 20:19:31,360 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2233.5 to 2233
+2025-05-02 20:19:31,445 - INFO - SUCCESS: Historical data received for DIS: 358 candles
+2025-05-02 20:19:31,562 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1896.56 to 1896
+2025-05-02 20:19:31,679 - INFO - SUCCESS: Historical data received for DAL: 358 candles
+2025-05-02 20:19:31,928 - INFO - No active positions
+2025-05-02 20:19:36,994 - INFO - No active positions
+2025-05-02 20:19:42,072 - INFO - No active positions
+2025-05-02 20:19:47,132 - INFO - No active positions
+2025-05-02 20:19:52,221 - INFO - No active positions
+2025-05-02 20:19:57,300 - INFO - No active positions
+2025-05-02 20:20:00,984 - INFO - Candle complete at 13:20:00
+2025-05-02 20:20:00,984 - INFO - NVDA - HA Open: 114.19, HA Close: 114.23, HA High: 114.32, HA Low: 114.14
+2025-05-02 20:20:00,984 - INFO - NVDA - RSI 25: -102.24, RSI 100: -134.51
+2025-05-02 20:20:00,997 - INFO - NVDA - Chandelier Exit Long: 114.89, Short: 114.31
+2025-05-02 20:20:01,005 - INFO - TSLA - HA Open: 292.09, HA Close: 291.65, HA High: 292.18, HA Low: 291.2
+2025-05-02 20:20:01,005 - INFO - TSLA - RSI 25: -196.3, RSI 100: -138.39
+2025-05-02 20:20:01,009 - INFO - TSLA - Chandelier Exit Long: 292.53, Short: 287.58
+2025-05-02 20:20:01,014 - INFO - AMZN - HA Open: 190.98, HA Close: 190.6, HA High: 190.98, HA Low: 190.57
+2025-05-02 20:20:01,014 - INFO - AMZN - RSI 25: -123.37, RSI 100: -136.37
+2025-05-02 20:20:01,014 - INFO - AMZN - Chandelier Exit Long: 192.06, Short: 189.61
+2025-05-02 20:20:01,028 - INFO - ARM - HA Open: 122.58, HA Close: 122.67, HA High: 122.71, HA Low: 122.58
+2025-05-02 20:20:01,029 - INFO - ARM - RSI 25: -237.05, RSI 100: -210.4
+2025-05-02 20:20:01,030 - INFO - ARM - Chandelier Exit Long: 122.81, Short: 121.52
+2025-05-02 20:20:01,030 - INFO - UBER - HA Open: 84.5, HA Close: 84.4, HA High: 84.5, HA Low: 84.38
+2025-05-02 20:20:01,030 - INFO - UBER - RSI 25: -199.46, RSI 100: -192.98
+2025-05-02 20:20:01,036 - INFO - UBER - Chandelier Exit Long: 84.68, Short: 84.04
+2025-05-02 20:20:01,038 - INFO - CCL - HA Open: 19.51, HA Close: 19.49, HA High: 19.51, HA Low: 19.48
+2025-05-02 20:20:01,040 - INFO - CCL - RSI 25: -195.71, RSI 100: -159.78
+2025-05-02 20:20:01,041 - INFO - CCL - Chandelier Exit Long: 19.58, Short: 19.35
+2025-05-02 20:20:01,041 - INFO - ORCL - HA Open: 151.55, HA Close: 151.39, HA High: 151.55, HA Low: 151.38
+2025-05-02 20:20:01,041 - INFO - ORCL - RSI 25: -143.67, RSI 100: -175.47
+2025-05-02 20:20:01,041 - INFO - ORCL - Chandelier Exit Long: 152.02, Short: 150.81
+2025-05-02 20:20:01,048 - INFO - COIN - HA Open: 206.96, HA Close: 206.77, HA High: 206.96, HA Low: 206.65
+2025-05-02 20:20:01,048 - INFO - COIN - RSI 25: -131.93, RSI 100: -132.19
+2025-05-02 20:20:01,048 - INFO - COIN - Chandelier Exit Long: 207.6, Short: 205.42
+2025-05-02 20:20:01,050 - INFO - CVX - HA Open: 137.76, HA Close: 137.77, HA High: 137.85, HA Low: 137.71
+2025-05-02 20:20:01,050 - INFO - CVX - RSI 25: -123.86, RSI 100: -133.63
+2025-05-02 20:20:01,050 - INFO - CVX - Chandelier Exit Long: 139.4, Short: 137.29
+2025-05-02 20:20:01,058 - INFO - PYPL - HA Open: 67.07, HA Close: 67.07, HA High: 67.09, HA Low: 67.07
+2025-05-02 20:20:01,058 - INFO - PYPL - RSI 25: -186.85, RSI 100: -133.84
+2025-05-02 20:20:01,058 - INFO - PYPL - Chandelier Exit Long: 67.14, Short: 66.52
+2025-05-02 20:20:01,063 - INFO - SCHW - HA Open: 82.73, HA Close: 82.72, HA High: 82.73, HA Low: 82.71
+2025-05-02 20:20:01,064 - INFO - SCHW - RSI 25: -90.57, RSI 100: -122.79
+2025-05-02 20:20:01,064 - INFO - SCHW - Chandelier Exit Long: 83.34, Short: 82.67
+2025-05-02 20:20:01,064 - INFO - SHOP - HA Open: 99.68, HA Close: 99.55, HA High: 99.68, HA Low: 99.5
+2025-05-02 20:20:01,064 - INFO - SHOP - RSI 25: -171.45, RSI 100: -137.05
+2025-05-02 20:20:01,064 - INFO - SHOP - Chandelier Exit Long: 100.13, Short: 98.23
+2025-05-02 20:20:01,072 - INFO - BABA - HA Open: 125.83, HA Close: 125.96, HA High: 125.99, HA Low: 125.83
+2025-05-02 20:20:01,072 - INFO - BABA - RSI 25: -240.98, RSI 100: -201.98
+2025-05-02 20:20:01,072 - INFO - BABA - Chandelier Exit Long: 125.72, Short: 124.57
+2025-05-02 20:20:01,074 - INFO - DIS - HA Open: 92.75, HA Close: 92.69, HA High: 92.75, HA Low: 92.66
+2025-05-02 20:20:01,074 - INFO - DIS - RSI 25: -129.76, RSI 100: -133.23
+2025-05-02 20:20:01,074 - INFO - DIS - Chandelier Exit Long: 93.01, Short: 92.58
+2025-05-02 20:20:01,080 - INFO - DAL - HA Open: 44.38, HA Close: 44.41, HA High: 44.45, HA Low: 44.38
+2025-05-02 20:20:01,080 - INFO - DAL - RSI 25: -190.49, RSI 100: -168.82
+2025-05-02 20:20:01,080 - INFO - DAL - Chandelier Exit Long: 44.51, Short: 44.18
+2025-05-02 20:20:01,082 - INFO - Next candle check in 5 minutes and 1 seconds
+2025-05-02 20:20:02,383 - INFO - No active positions
+2025-05-02 20:20:07,480 - INFO - No active positions
+2025-05-02 20:20:12,580 - INFO - No active positions
+2025-05-02 20:20:17,681 - INFO - No active positions
+2025-05-02 20:20:22,775 - INFO - No active positions
+2025-05-02 20:20:27,871 - INFO - No active positions
+2025-05-02 20:20:32,982 - INFO - No active positions
+2025-05-02 20:20:38,059 - INFO - No active positions
+2025-05-02 20:20:43,140 - INFO - No active positions
+2025-05-02 20:20:48,218 - INFO - No active positions
+2025-05-02 20:20:53,301 - INFO - No active positions
+2025-05-02 20:20:58,385 - INFO - No active positions
+2025-05-02 20:21:03,457 - INFO - No active positions
+2025-05-02 20:21:08,538 - INFO - No active positions
+2025-05-02 20:21:13,628 - INFO - No active positions
+2025-05-02 20:21:18,717 - INFO - No active positions
+2025-05-02 20:21:23,791 - INFO - No active positions
+2025-05-02 20:21:28,848 - INFO - No active positions
+2025-05-02 20:21:33,916 - INFO - No active positions
+2025-05-02 20:21:38,992 - INFO - No active positions
+2025-05-02 20:21:44,087 - INFO - No active positions
+2025-05-02 20:21:49,176 - INFO - No active positions
+2025-05-02 20:21:54,263 - INFO - No active positions
+2025-05-02 20:21:59,338 - INFO - No active positions
+2025-05-02 20:22:04,418 - INFO - No active positions
+2025-05-02 20:22:09,511 - INFO - No active positions
+2025-05-02 20:22:14,598 - INFO - No active positions
+2025-05-02 20:22:19,694 - INFO - No active positions
+2025-05-02 20:22:24,771 - INFO - No active positions
+2025-05-02 20:22:29,828 - INFO - No active positions
+2025-05-02 20:22:34,911 - INFO - No active positions
+2025-05-02 20:22:40,005 - INFO - No active positions
+2025-05-02 20:22:45,094 - INFO - No active positions
+2025-05-02 20:22:50,176 - INFO - No active positions
+2025-05-02 20:22:55,258 - INFO - No active positions
+2025-05-02 20:23:00,339 - INFO - No active positions
+2025-05-02 20:23:05,414 - INFO - No active positions
+2025-05-02 20:23:10,479 - INFO - No active positions
+2025-05-02 20:23:15,555 - INFO - No active positions
+2025-05-02 20:23:20,640 - INFO - No active positions
+2025-05-02 20:23:25,718 - INFO - No active positions
+2025-05-02 20:23:30,815 - INFO - No active positions
+2025-05-02 20:23:35,905 - INFO - No active positions
+2025-05-02 20:23:40,980 - INFO - No active positions
+2025-05-02 20:23:46,048 - INFO - No active positions
+2025-05-02 20:23:51,122 - INFO - No active positions
+2025-05-02 20:23:56,206 - INFO - No active positions
+2025-05-02 20:24:01,250 - INFO - No active positions
+2025-05-02 20:24:06,323 - INFO - No active positions
+2025-05-02 20:24:11,400 - INFO - No active positions
+2025-05-02 20:24:16,458 - INFO - No active positions
+2025-05-02 20:24:21,543 - INFO - No active positions
+2025-05-02 20:24:26,627 - INFO - No active positions
+2025-05-02 20:24:31,692 - INFO - No active positions
+2025-05-02 20:24:38,032 - INFO - No active positions
+2025-05-02 21:51:08,430 - ERROR - Error 2103: Market data farm connection is broken:usfarm
+2025-05-02 21:51:08,766 - ERROR - Error 1100: Connectivity between IBKR and TWS has been lost.
+2025-05-02 21:51:09,647 - ERROR - Error 2157: Sec-def data farm connection is broken:secdefil
+2025-05-02 21:51:09,771 - ERROR - Error 2105: HMDS data farm connection is broken:ushmds
+2025-05-02 21:51:12,144 - INFO - No active positions
+2025-05-02 21:51:17,206 - INFO - No active positions
+2025-05-02 21:51:22,320 - INFO - No active positions
+2025-05-02 21:51:27,423 - INFO - No active positions
+2025-05-02 21:51:29,082 - INFO - Candle complete at 14:51:29
+2025-05-02 21:51:29,092 - INFO - NVDA - HA Open: 114.21, HA Close: 114.31, HA High: 114.47, HA Low: 114.21
+2025-05-02 21:51:29,094 - INFO - NVDA - RSI 25: 46.26, RSI 100: 53.65
+2025-05-02 21:51:29,095 - INFO - NVDA - Chandelier Exit Long: 114.73, Short: 114.47
+2025-05-02 21:51:29,106 - INFO - TSLA - HA Open: 291.87, HA Close: 292.45, HA High: 293.59, HA Low: 291.83
+2025-05-02 21:51:29,108 - INFO - TSLA - RSI 25: -68.75, RSI 100: -109.74
+2025-05-02 21:51:29,109 - INFO - TSLA - Chandelier Exit Long: 290.61, Short: 289.88
+2025-05-02 21:51:29,119 - INFO - AMZN - HA Open: 190.79, HA Close: 190.56, HA High: 190.92, HA Low: 190.3
+2025-05-02 21:51:29,121 - INFO - AMZN - RSI 25: 57.53, RSI 100: 60.1
+2025-05-02 21:51:29,122 - INFO - AMZN - Chandelier Exit Long: 191.64, Short: 190.49
+2025-05-02 21:51:29,132 - INFO - ARM - HA Open: 122.63, HA Close: 122.68, HA High: 122.89, HA Low: 122.59
+2025-05-02 21:51:29,134 - INFO - ARM - RSI 25: 70.03, RSI 100: 67.46
+2025-05-02 21:51:29,135 - INFO - ARM - Chandelier Exit Long: 122.55, Short: 121.94
+2025-05-02 21:51:29,143 - INFO - UBER - HA Open: 84.45, HA Close: 84.41, HA High: 84.47, HA Low: 84.33
+2025-05-02 21:51:29,144 - INFO - UBER - RSI 25: 66.27, RSI 100: 65.52
+2025-05-02 21:51:29,145 - INFO - UBER - Chandelier Exit Long: 84.64, Short: 84.08
+2025-05-02 21:51:29,154 - INFO - CCL - HA Open: 19.5, HA Close: 19.49, HA High: 19.52, HA Low: 19.47
+2025-05-02 21:51:29,155 - INFO - CCL - RSI 25: 66.18, RSI 100: 61.51
+2025-05-02 21:51:29,156 - INFO - CCL - Chandelier Exit Long: 19.54, Short: 19.39
+2025-05-02 21:51:29,165 - INFO - ORCL - HA Open: 151.47, HA Close: 151.47, HA High: 151.66, HA Low: 151.36
+2025-05-02 21:51:29,166 - INFO - ORCL - RSI 25: 55.39, RSI 100: 60.54
+2025-05-02 21:51:29,167 - INFO - ORCL - Chandelier Exit Long: 151.76, Short: 151.07
+2025-05-02 21:51:29,177 - INFO - COIN - HA Open: 206.87, HA Close: 207.02, HA High: 207.41, HA Low: 206.7
+2025-05-02 21:51:29,178 - INFO - COIN - RSI 25: 42.51, RSI 100: 42.57
+2025-05-02 21:51:29,179 - INFO - COIN - Chandelier Exit Long: 206.8, Short: 206.87
+2025-05-02 21:51:29,188 - INFO - CVX - HA Open: 137.76, HA Close: 137.94, HA High: 138.11, HA Low: 137.76
+2025-05-02 21:51:29,190 - INFO - CVX - RSI 25: 46.18, RSI 100: 48.43
+2025-05-02 21:51:29,191 - INFO - CVX - Chandelier Exit Long: 139.08, Short: 137.83
+2025-05-02 21:51:29,200 - INFO - PYPL - HA Open: 67.07, HA Close: 67.08, HA High: 67.15, HA Low: 67.05
+2025-05-02 21:51:29,201 - INFO - PYPL - RSI 25: 64.79, RSI 100: 56.8
+2025-05-02 21:51:29,203 - INFO - PYPL - Chandelier Exit Long: 66.98, Short: 66.75
+2025-05-02 21:51:29,212 - INFO - SCHW - HA Open: 82.73, HA Close: 82.73, HA High: 82.79, HA Low: 82.71
+2025-05-02 21:51:29,213 - INFO - SCHW - RSI 25: 46.99, RSI 100: 54.66
+2025-05-02 21:51:29,214 - INFO - SCHW - Chandelier Exit Long: 83.22, Short: 82.79
+2025-05-02 21:51:29,223 - INFO - SHOP - HA Open: 99.61, HA Close: 99.62, HA High: 99.75, HA Low: 99.51
+2025-05-02 21:51:29,224 - INFO - SHOP - RSI 25: 60.39, RSI 100: 54.64
+2025-05-02 21:51:29,225 - INFO - SHOP - Chandelier Exit Long: 100.01, Short: 98.35
+2025-05-02 21:51:29,233 - INFO - BABA - HA Open: 125.89, HA Close: 126.01, HA High: 126.16, HA Low: 125.88
+2025-05-02 21:51:29,235 - INFO - BABA - RSI 25: 69.13, RSI 100: 65.14
+2025-05-02 21:51:29,236 - INFO - BABA - Chandelier Exit Long: 125.6, Short: 124.81
+2025-05-02 21:51:29,246 - INFO - DIS - HA Open: 92.72, HA Close: 92.73, HA High: 92.85, HA Low: 92.68
+2025-05-02 21:51:29,247 - INFO - DIS - RSI 25: 54.66, RSI 100: 55.34
+2025-05-02 21:51:29,248 - INFO - DIS - Chandelier Exit Long: 92.85, Short: 92.77
+2025-05-02 21:51:29,258 - INFO - DAL - HA Open: 44.39, HA Close: 44.48, HA High: 44.54, HA Low: 44.39
+2025-05-02 21:51:29,260 - INFO - DAL - RSI 25: 62.98, RSI 100: 60.0
+2025-05-02 21:51:29,261 - INFO - DAL - Chandelier Exit Long: 44.39, Short: 44.3
+2025-05-02 21:51:29,264 - INFO - Next candle check in 4 minutes and 29 seconds
+2025-05-02 21:51:30,272 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,281 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,288 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,297 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,305 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,312 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,369 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,376 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,381 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,394 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,400 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,469 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,475 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,482 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:30,569 - ERROR - Error 200: No security definition has been found for the request
+2025-05-02 21:51:32,523 - INFO - No active positions
+2025-05-02 21:51:37,610 - INFO - No active positions
+2025-05-02 21:51:42,685 - INFO - No active positions
+2025-05-02 21:51:47,760 - INFO - No active positions
+2025-05-02 21:51:52,840 - INFO - No active positions
+2025-05-02 21:51:57,918 - INFO - No active positions
+2025-05-02 21:52:02,981 - INFO - No active positions
+2025-05-02 21:52:08,045 - INFO - No active positions
+2025-05-02 21:52:13,122 - INFO - No active positions
+2025-05-02 21:52:18,195 - INFO - No active positions
+2025-05-02 21:52:23,276 - INFO - No active positions
+2025-05-02 21:52:28,351 - INFO - No active positions
+2025-05-02 21:52:33,427 - INFO - No active positions
+2025-05-02 21:52:38,498 - INFO - No active positions
+2025-05-02 21:52:43,575 - INFO - No active positions
+2025-05-02 21:52:48,638 - INFO - No active positions
+2025-05-02 21:52:53,709 - INFO - No active positions
+2025-05-02 21:52:58,752 - INFO - No active positions
+2025-05-02 21:53:03,834 - INFO - No active positions
+2025-05-02 21:53:08,894 - INFO - No active positions
+2025-05-02 21:53:13,975 - INFO - No active positions
+2025-05-02 21:53:19,052 - INFO - No active positions
+2025-05-02 21:53:24,127 - INFO - No active positions
+2025-05-02 21:53:29,213 - INFO - No active positions

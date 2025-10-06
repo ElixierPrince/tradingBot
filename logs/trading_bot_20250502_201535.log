@@ -1,0 +1,26 @@
+2025-05-02 20:15:35,069 - INFO - Algorithmic Trading Bot Starting...
+2025-05-02 20:15:35,069 - INFO - Connecting to Interactive Brokers Gateway...
+2025-05-02 20:15:35,082 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 20:15:35,082 - INFO - Starting analysis of tickers: NVDA, TSLA, AMZN, ARM, UBER, CCL, ORCL, COIN, CVX, PYPL, SCHW, SHOP, BABA, DIS, DAL
+2025-05-02 20:15:35,082 - WARNING - Insufficient historical data for NVDA. Data collection mode enabled.
+2025-05-02 20:15:35,082 - WARNING - Insufficient historical data for TSLA. Data collection mode enabled.
+2025-05-02 20:15:35,082 - WARNING - Insufficient historical data for AMZN. Data collection mode enabled.
+2025-05-02 20:15:35,085 - WARNING - Insufficient historical data for ARM. Data collection mode enabled.
+2025-05-02 20:15:35,085 - WARNING - Insufficient historical data for UBER. Data collection mode enabled.
+2025-05-02 20:15:35,085 - WARNING - Insufficient historical data for CCL. Data collection mode enabled.
+2025-05-02 20:15:35,088 - WARNING - Insufficient historical data for ORCL. Data collection mode enabled.
+2025-05-02 20:15:35,088 - WARNING - Insufficient historical data for COIN. Data collection mode enabled.
+2025-05-02 20:15:35,088 - WARNING - Insufficient historical data for CVX. Data collection mode enabled.
+2025-05-02 20:15:35,117 - WARNING - Insufficient historical data for PYPL. Data collection mode enabled.
+2025-05-02 20:15:35,117 - WARNING - Insufficient historical data for SCHW. Data collection mode enabled.
+2025-05-02 20:15:35,117 - WARNING - Insufficient historical data for SHOP. Data collection mode enabled.
+2025-05-02 20:15:35,117 - WARNING - Insufficient historical data for BABA. Data collection mode enabled.
+2025-05-02 20:15:35,125 - WARNING - Insufficient historical data for DIS. Data collection mode enabled.
+2025-05-02 20:15:35,125 - WARNING - Insufficient historical data for DAL. Data collection mode enabled.
+2025-05-02 20:15:35,155 - INFO - No active positions
+2025-05-02 20:15:35,232 - INFO - Next candle check in 5 minutes and 35 seconds
+2025-05-02 20:15:35,232 - ERROR - Error 2174: Warning: You submitted request with date-time attributes without explicit time zone. Please switch to use yyyymmdd-hh:mm:ss in UTC or use instrument time zone, like US/Eastern. Implied time zone functionality will be removed in the next API release
+2025-05-02 20:15:40,190 - INFO - No active positions
+2025-05-02 20:15:41,015 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 48453.58 to 48453
+2025-05-02 20:15:41,061 - WARNING - Connection closed
+2025-05-02 20:15:41,061 - ERROR - Critical error: local variable 'data' referenced before assignment

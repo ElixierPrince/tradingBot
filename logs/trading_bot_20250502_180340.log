@@ -1,0 +1,35 @@
+2025-05-02 18:03:40,353 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 18:03:40,353 - INFO - Starting analysis of tickers: AAPL, MSFT, AMZN, GOOGL, META
+2025-05-02 18:03:40,368 - WARNING - Insufficient historical data for AAPL. Data collection mode enabled.
+2025-05-02 18:03:40,400 - WARNING - Insufficient historical data for MSFT. Data collection mode enabled.
+2025-05-02 18:03:40,434 - WARNING - Insufficient historical data for AMZN. Data collection mode enabled.
+2025-05-02 18:03:40,467 - WARNING - Insufficient historical data for GOOGL. Data collection mode enabled.
+2025-05-02 18:03:40,496 - WARNING - Insufficient historical data for META. Data collection mode enabled.
+2025-05-02 18:03:40,500 - INFO - No active positions
+2025-05-02 18:03:40,554 - INFO - Next candle check in 2 minutes and 40 seconds
+2025-05-02 18:03:45,541 - INFO - No active positions
+2025-05-02 18:03:50,591 - INFO - No active positions
+2025-05-02 18:03:55,630 - INFO - No active positions
+2025-05-02 18:04:00,666 - INFO - No active positions
+2025-05-02 18:04:05,695 - INFO - No active positions
+2025-05-02 18:04:10,724 - INFO - No active positions
+2025-05-02 18:04:15,759 - INFO - No active positions
+2025-05-02 18:04:20,807 - INFO - No active positions
+2025-05-02 18:04:25,838 - INFO - No active positions
+2025-05-02 18:04:30,880 - INFO - No active positions
+2025-05-02 18:04:35,926 - INFO - No active positions
+2025-05-02 18:04:40,960 - INFO - No active positions
+2025-05-02 18:04:45,977 - INFO - No active positions
+2025-05-02 18:04:51,002 - INFO - No active positions
+2025-05-02 18:04:56,046 - INFO - No active positions
+2025-05-02 18:05:00,562 - INFO - Candle complete at 18:05:00
+2025-05-02 18:05:00,564 - INFO - AAPL - HA Open: 205.83, HA Close: 204.95, HA High: 205.83, HA Low: 204.86
+2025-05-02 18:05:00,564 - INFO - MSFT - HA Open: 435.28, HA Close: 434.33, HA High: 435.28, HA Low: 434.18
+2025-05-02 18:05:00,569 - INFO - AMZN - HA Open: 188.56, HA Close: 189.35, HA High: 189.47, HA Low: 188.56
+2025-05-02 18:05:00,571 - INFO - GOOGL - HA Open: 163.87, HA Close: 164.27, HA High: 164.32, HA Low: 163.87
+2025-05-02 18:05:00,572 - INFO - META - HA Open: 594.73, HA Close: 597.62, HA High: 597.83, HA Low: 594.73
+2025-05-02 18:05:00,572 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 18:05:01,084 - INFO - No active positions
+2025-05-02 18:05:06,119 - INFO - No active positions
+2025-05-02 18:05:11,154 - INFO - No active positions
+2025-05-02 18:05:16,177 - INFO - No active positions

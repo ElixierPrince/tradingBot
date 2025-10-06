@@ -1,0 +1,186 @@
+2025-05-02 17:25:37,780 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 17:25:37,780 - INFO - Starting analysis of tickers: PFE, PG, PYPL, QCOM, RF
+2025-05-02 17:25:37,806 - INFO - No active positions
+2025-05-02 17:25:37,839 - INFO - Next candle check in 5 minutes and 37 seconds
+2025-05-02 17:25:42,831 - INFO - No active positions
+2025-05-02 17:25:47,845 - INFO - No active positions
+2025-05-02 17:25:52,866 - INFO - No active positions
+2025-05-02 17:25:57,879 - INFO - No active positions
+2025-05-02 17:26:02,919 - INFO - No active positions
+2025-05-02 17:26:07,942 - INFO - No active positions
+2025-05-02 17:26:12,974 - INFO - No active positions
+2025-05-02 17:26:18,000 - INFO - No active positions
+2025-05-02 17:26:23,012 - INFO - No active positions
+2025-05-02 17:26:28,048 - INFO - No active positions
+2025-05-02 17:26:33,071 - INFO - No active positions
+2025-05-02 17:26:38,094 - INFO - No active positions
+2025-05-02 17:26:43,123 - INFO - No active positions
+2025-05-02 17:26:48,157 - INFO - No active positions
+2025-05-02 17:26:53,183 - INFO - No active positions
+2025-05-02 17:26:58,210 - INFO - No active positions
+2025-05-02 17:27:03,232 - INFO - No active positions
+2025-05-02 17:27:08,260 - INFO - No active positions
+2025-05-02 17:27:13,286 - INFO - No active positions
+2025-05-02 17:27:18,309 - INFO - No active positions
+2025-05-02 17:27:23,331 - INFO - No active positions
+2025-05-02 17:27:28,367 - INFO - No active positions
+2025-05-02 17:27:33,392 - INFO - No active positions
+2025-05-02 17:27:38,428 - INFO - No active positions
+2025-05-02 17:27:43,460 - INFO - No active positions
+2025-05-02 17:27:48,494 - INFO - No active positions
+2025-05-02 17:27:53,535 - INFO - No active positions
+2025-05-02 17:27:58,569 - INFO - No active positions
+2025-05-02 17:28:03,603 - INFO - No active positions
+2025-05-02 17:28:08,637 - INFO - No active positions
+2025-05-02 17:28:13,671 - INFO - No active positions
+2025-05-02 17:28:18,705 - INFO - No active positions
+2025-05-02 17:28:23,740 - INFO - No active positions
+2025-05-02 17:28:28,772 - INFO - No active positions
+2025-05-02 17:28:33,805 - INFO - No active positions
+2025-05-02 17:28:38,838 - INFO - No active positions
+2025-05-02 17:28:43,871 - INFO - No active positions
+2025-05-02 17:28:48,906 - INFO - No active positions
+2025-05-02 17:28:53,939 - INFO - No active positions
+2025-05-02 17:28:58,957 - INFO - No active positions
+2025-05-02 17:29:03,991 - INFO - No active positions
+2025-05-02 17:29:09,026 - INFO - No active positions
+2025-05-02 17:29:14,058 - INFO - No active positions
+2025-05-02 17:29:19,093 - INFO - No active positions
+2025-05-02 17:29:24,110 - INFO - No active positions
+2025-05-02 17:29:29,145 - INFO - No active positions
+2025-05-02 17:29:34,179 - INFO - No active positions
+2025-05-02 17:29:39,196 - INFO - No active positions
+2025-05-02 17:29:44,229 - INFO - No active positions
+2025-05-02 17:29:49,263 - INFO - No active positions
+2025-05-02 17:29:54,295 - INFO - No active positions
+2025-05-02 17:29:59,331 - INFO - No active positions
+2025-05-02 17:30:00,852 - INFO - Candle complete at 17:30:00
+2025-05-02 17:30:00,854 - INFO - PFE - HA Open: 24.09, HA Close: 24.09, HA High: 24.11, HA Low: 24.08
+2025-05-02 17:30:00,854 - INFO - PG - HA Open: 160.98, HA Close: 160.95, HA High: 161.04, HA Low: 160.81
+2025-05-02 17:30:00,858 - INFO - PYPL - HA Open: 66.76, HA Close: 66.76, HA High: 66.86, HA Low: 66.66
+2025-05-02 17:30:00,860 - INFO - QCOM - HA Open: 139.26, HA Close: 139.28, HA High: 139.44, HA Low: 139.13
+2025-05-02 17:30:00,862 - INFO - RF - HA Open: 20.94, HA Close: 20.94, HA High: 20.97, HA Low: 20.92
+2025-05-02 17:30:00,863 - INFO - New batch of tickers: SBUX, SCHW, SHOP, SLB, SNAP
+2025-05-02 17:30:00,864 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 17:30:04,366 - INFO - No active positions
+2025-05-02 17:30:09,398 - INFO - No active positions
+2025-05-02 17:30:14,432 - INFO - No active positions
+2025-05-02 17:30:19,466 - INFO - No active positions
+2025-05-02 17:30:24,499 - INFO - No active positions
+2025-05-02 17:30:29,517 - INFO - No active positions
+2025-05-02 17:30:34,534 - INFO - No active positions
+2025-05-02 17:30:39,553 - INFO - No active positions
+2025-05-02 17:30:44,589 - INFO - No active positions
+2025-05-02 17:30:49,620 - INFO - No active positions
+2025-05-02 17:30:54,655 - INFO - No active positions
+2025-05-02 17:30:59,688 - INFO - No active positions
+2025-05-02 17:31:04,704 - INFO - No active positions
+2025-05-02 17:31:09,743 - INFO - No active positions
+2025-05-02 17:31:14,771 - INFO - No active positions
+2025-05-02 17:31:19,790 - INFO - No active positions
+2025-05-02 17:31:24,821 - INFO - No active positions
+2025-05-02 17:31:29,849 - INFO - No active positions
+2025-05-02 17:31:34,873 - INFO - No active positions
+2025-05-02 17:31:39,905 - INFO - No active positions
+2025-05-02 17:31:44,926 - INFO - No active positions
+2025-05-02 17:31:49,960 - INFO - No active positions
+2025-05-02 17:31:54,977 - INFO - No active positions
+2025-05-02 17:32:00,019 - INFO - No active positions
+2025-05-02 17:32:05,052 - INFO - No active positions
+2025-05-02 17:32:10,087 - INFO - No active positions
+2025-05-02 17:32:15,111 - INFO - No active positions
+2025-05-02 17:32:20,146 - INFO - No active positions
+2025-05-02 17:32:25,152 - INFO - No active positions
+2025-05-02 17:32:30,180 - INFO - No active positions
+2025-05-02 17:32:35,218 - INFO - No active positions
+2025-05-02 17:32:40,247 - INFO - No active positions
+2025-05-02 17:32:45,283 - INFO - No active positions
+2025-05-02 17:32:50,317 - INFO - No active positions
+2025-05-02 17:32:55,343 - INFO - No active positions
+2025-05-02 17:33:00,379 - INFO - No active positions
+2025-05-02 17:33:05,413 - INFO - No active positions
+2025-05-02 17:33:10,426 - INFO - No active positions
+2025-05-02 17:33:15,451 - INFO - No active positions
+2025-05-02 17:33:20,486 - INFO - No active positions
+2025-05-02 17:33:25,515 - INFO - No active positions
+2025-05-02 17:33:30,548 - INFO - No active positions
+2025-05-02 17:33:35,580 - INFO - No active positions
+2025-05-02 17:33:40,617 - INFO - No active positions
+2025-05-02 17:33:45,634 - INFO - No active positions
+2025-05-02 17:33:50,667 - INFO - No active positions
+2025-05-02 17:33:55,688 - INFO - No active positions
+2025-05-02 17:34:00,718 - INFO - No active positions
+2025-05-02 17:34:05,749 - INFO - No active positions
+2025-05-02 17:34:10,794 - INFO - No active positions
+2025-05-02 17:34:15,815 - INFO - No active positions
+2025-05-02 17:34:20,836 - INFO - No active positions
+2025-05-02 17:34:25,870 - INFO - No active positions
+2025-05-02 17:34:30,904 - INFO - No active positions
+2025-05-02 17:34:35,936 - INFO - No active positions
+2025-05-02 17:34:40,953 - INFO - No active positions
+2025-05-02 17:34:45,971 - INFO - No active positions
+2025-05-02 17:34:51,022 - INFO - No active positions
+2025-05-02 17:34:56,054 - INFO - No active positions
+2025-05-02 17:35:00,877 - INFO - Candle complete at 17:35:00
+2025-05-02 17:35:00,877 - INFO - SBUX - HA Open: 83.91, HA Close: 83.93, HA High: 84.09, HA Low: 83.82
+2025-05-02 17:35:00,884 - INFO - SCHW - HA Open: 83.08, HA Close: 83.06, HA High: 83.11, HA Low: 82.98
+2025-05-02 17:35:00,886 - INFO - SHOP - HA Open: 98.45, HA Close: 98.4, HA High: 98.51, HA Low: 98.17
+2025-05-02 17:35:00,888 - INFO - SLB - HA Open: 34.28, HA Close: 34.28, HA High: 34.35, HA Low: 34.23
+2025-05-02 17:35:00,891 - INFO - SNAP - HA Open: 14.6, HA Close: 14.59, HA High: 20.97, HA Low: 8.19
+2025-05-02 17:35:00,892 - INFO - New batch of tickers: TSLA, TSM, U, UBER, USB
+2025-05-02 17:35:00,893 - INFO - Next candle check in 5 minutes and 0 seconds
+2025-05-02 17:35:01,074 - INFO - No active positions
+2025-05-02 17:35:06,093 - INFO - No active positions
+2025-05-02 17:35:11,123 - INFO - No active positions
+2025-05-02 17:35:16,139 - INFO - No active positions
+2025-05-02 17:35:21,168 - INFO - No active positions
+2025-05-02 17:35:26,195 - INFO - No active positions
+2025-05-02 17:35:31,229 - INFO - No active positions
+2025-05-02 17:35:36,251 - INFO - No active positions
+2025-05-02 17:35:41,277 - INFO - No active positions
+2025-05-02 17:35:46,311 - INFO - No active positions
+2025-05-02 17:35:51,345 - INFO - No active positions
+2025-05-02 17:35:56,363 - INFO - No active positions
+2025-05-02 17:36:01,388 - INFO - No active positions
+2025-05-02 17:36:06,412 - INFO - No active positions
+2025-05-02 17:36:11,447 - INFO - No active positions
+2025-05-02 17:36:16,457 - INFO - No active positions
+2025-05-02 17:36:21,492 - INFO - No active positions
+2025-05-02 17:36:26,528 - INFO - No active positions
+2025-05-02 17:36:31,549 - INFO - No active positions
+2025-05-02 17:36:36,571 - INFO - No active positions
+2025-05-02 17:36:41,611 - INFO - No active positions
+2025-05-02 17:36:46,645 - INFO - No active positions
+2025-05-02 17:36:51,671 - INFO - No active positions
+2025-05-02 17:36:56,679 - INFO - No active positions
+2025-05-02 17:37:01,706 - INFO - No active positions
+2025-05-02 17:37:06,720 - INFO - No active positions
+2025-05-02 17:37:11,758 - INFO - No active positions
+2025-05-02 17:37:16,798 - INFO - No active positions
+2025-05-02 17:37:21,814 - INFO - No active positions
+2025-05-02 17:37:26,846 - INFO - No active positions
+2025-05-02 17:37:31,879 - INFO - No active positions
+2025-05-02 17:37:36,915 - INFO - No active positions
+2025-05-02 17:37:41,937 - INFO - No active positions
+2025-05-02 17:37:46,955 - INFO - No active positions
+2025-05-02 17:37:52,002 - INFO - No active positions
+2025-05-02 17:37:57,034 - INFO - No active positions
+2025-05-02 17:38:02,064 - INFO - No active positions
+2025-05-02 17:38:07,091 - INFO - No active positions
+2025-05-02 17:38:12,119 - INFO - No active positions
+2025-05-02 17:38:17,150 - INFO - No active positions
+2025-05-02 17:38:22,172 - INFO - No active positions
+2025-05-02 17:38:27,208 - INFO - No active positions
+2025-05-02 17:38:32,223 - INFO - No active positions
+2025-05-02 17:38:37,249 - INFO - No active positions
+2025-05-02 17:38:42,267 - INFO - No active positions
+2025-05-02 17:38:47,287 - INFO - No active positions
+2025-05-02 17:38:52,317 - INFO - No active positions
+2025-05-02 17:38:57,354 - INFO - No active positions
+2025-05-02 17:39:02,380 - INFO - No active positions
+2025-05-02 17:39:07,419 - INFO - No active positions
+2025-05-02 17:39:12,452 - INFO - No active positions
+2025-05-02 17:39:17,483 - INFO - No active positions
+2025-05-02 17:39:22,504 - INFO - No active positions
+2025-05-02 17:39:27,539 - INFO - No active positions
+2025-05-02 17:39:32,556 - INFO - No active positions

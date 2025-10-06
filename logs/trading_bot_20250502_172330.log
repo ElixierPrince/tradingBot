@@ -1,0 +1,4 @@
+2025-05-02 17:23:30,210 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 17:23:30,210 - INFO - Starting analysis of tickers: NKE, NVDA, ON, ORCL, OXY
+2025-05-02 17:23:30,233 - INFO - No active positions
+2025-05-02 17:23:30,233 - WARNING - Connection closed

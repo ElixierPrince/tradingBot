@@ -1,0 +1,1531 @@
+2025-05-02 22:14:21,028 - INFO - Algorithmic Trading Bot Starting...
+2025-05-02 22:14:21,028 - INFO - Connecting to Interactive Brokers Gateway...
+2025-05-02 22:14:21,028 - INFO - SUCCESS: Connected to Interactive Brokers! Next Valid Order ID: 1
+2025-05-02 22:14:21,028 - INFO - Starting analysis of tickers: NVDA, TSLA, AMZN, ARM, UBER, CCL, ORCL, COIN, CVX, PYPL, SCHW, SHOP, BABA, DIS, DAL
+2025-05-02 22:14:21,077 - WARNING - Insufficient historical data for NVDA. Data collection mode enabled.
+2025-05-02 22:14:21,133 - WARNING - Insufficient historical data for TSLA. Data collection mode enabled.
+2025-05-02 22:14:21,196 - WARNING - Insufficient historical data for AMZN. Data collection mode enabled.
+2025-05-02 22:14:21,263 - WARNING - Insufficient historical data for ARM. Data collection mode enabled.
+2025-05-02 22:14:21,347 - WARNING - Insufficient historical data for UBER. Data collection mode enabled.
+2025-05-02 22:14:21,448 - WARNING - Insufficient historical data for CCL. Data collection mode enabled.
+2025-05-02 22:14:21,538 - WARNING - Insufficient historical data for ORCL. Data collection mode enabled.
+2025-05-02 22:14:21,647 - WARNING - Insufficient historical data for COIN. Data collection mode enabled.
+2025-05-02 22:14:21,768 - WARNING - Insufficient historical data for CVX. Data collection mode enabled.
+2025-05-02 22:14:21,854 - WARNING - Insufficient historical data for PYPL. Data collection mode enabled.
+2025-05-02 22:14:21,947 - WARNING - Insufficient historical data for SCHW. Data collection mode enabled.
+2025-05-02 22:14:22,048 - WARNING - Insufficient historical data for SHOP. Data collection mode enabled.
+2025-05-02 22:14:22,121 - WARNING - Insufficient historical data for BABA. Data collection mode enabled.
+2025-05-02 22:14:22,247 - WARNING - Insufficient historical data for DIS. Data collection mode enabled.
+2025-05-02 22:14:22,316 - WARNING - Insufficient historical data for DAL. Data collection mode enabled.
+2025-05-02 22:14:22,355 - INFO - No active positions
+2025-05-02 22:14:22,464 - INFO - Next candle check scheduled for 15:15:00 (37 seconds from now)
+2025-05-02 22:14:23,156 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1827.33 to 1827
+2025-05-02 22:14:23,188 - INFO - SUCCESS: Historical data received for ORCL: 741 candles
+2025-05-02 22:14:23,619 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 8113.98 to 8113
+2025-05-02 22:14:23,651 - INFO - SUCCESS: Historical data received for CCL: 741 candles
+2025-05-02 22:14:23,944 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 5058.79 to 5058
+2025-05-02 22:14:23,975 - INFO - SUCCESS: Historical data received for UBER: 741 candles
+2025-05-02 22:14:24,134 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 48453.58 to 48453
+2025-05-02 22:14:24,158 - INFO - SUCCESS: Historical data received for TSLA: 741 candles
+2025-05-02 22:14:24,366 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 89604.78 to 89604
+2025-05-02 22:14:24,415 - INFO - SUCCESS: Historical data received for NVDA: 741 candles
+2025-05-02 22:14:24,514 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 876.85 to 876
+2025-05-02 22:14:24,614 - INFO - SUCCESS: Historical data received for ARM: 741 candles
+2025-05-02 22:14:24,697 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 14643.91 to 14643
+2025-05-02 22:14:24,819 - INFO - SUCCESS: Historical data received for AMZN: 746 candles
+2025-05-02 22:14:24,988 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2286.41 to 2286
+2025-05-02 22:14:25,113 - INFO - SUCCESS: Historical data received for COIN: 741 candles
+2025-05-02 22:14:25,196 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1848.7 to 1848
+2025-05-02 22:14:25,333 - INFO - SUCCESS: Historical data received for CVX: 742 candles
+2025-05-02 22:14:25,414 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1113.73 to 1113
+2025-05-02 22:14:25,503 - INFO - SUCCESS: Historical data received for SCHW: 742 candles
+2025-05-02 22:14:25,710 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 7117.25 to 7117
+2025-05-02 22:14:25,821 - INFO - SUCCESS: Historical data received for PYPL: 742 candles
+2025-05-02 22:14:25,975 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2568.48 to 2568
+2025-05-02 22:14:26,153 - INFO - SUCCESS: Historical data received for SHOP: 742 candles
+2025-05-02 22:14:26,233 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 3782.71 to 3782
+2025-05-02 22:14:26,347 - INFO - SUCCESS: Historical data received for BABA: 741 candles
+2025-05-02 22:14:26,415 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 2233.5 to 2233
+2025-05-02 22:14:26,534 - INFO - SUCCESS: Historical data received for DIS: 742 candles
+2025-05-02 22:14:26,615 - ERROR - Error 2176: Warning: Your API version does not support fractional share size rules. Please upgrade to a minimum version 163. Trimmed value 1896.56 to 1896
+2025-05-02 22:14:26,698 - INFO - SUCCESS: Historical data received for DAL: 742 candles
+2025-05-02 22:14:27,440 - INFO - No active positions
+2025-05-02 22:14:32,529 - INFO - No active positions
+2025-05-02 22:14:37,617 - INFO - No active positions
+2025-05-02 22:14:42,700 - INFO - No active positions
+2025-05-02 22:14:47,783 - INFO - No active positions
+2025-05-02 22:14:52,857 - INFO - No active positions
+2025-05-02 22:14:57,942 - INFO - No active positions
+2025-05-02 22:15:00,011 - INFO - Processing candle at exact interval: 15:15:00
+2025-05-02 22:15:00,014 - INFO - NVDA Raw Candle - Open: 114.26, High: 114.33, Low: 114.25, Close: 114.32
+2025-05-02 22:15:00,016 - INFO - Converting to Heikin Ashi for NVDA...
+2025-05-02 22:15:00,017 - INFO - HA_Open: 114.4 = (prev_HA_O + prev_HA_C) / 2 = (114.44 + 114.37) / 2
+2025-05-02 22:15:00,020 - INFO - HA_Close: 114.29 = (O + H + L + C) / 4 = (114.26 + 114.33 + 114.25 + 114.32) / 4
+2025-05-02 22:15:00,021 - INFO - HA_High: 114.4 = max(H, HA_O, HA_C) = max(114.33, 114.4, 114.29)
+2025-05-02 22:15:00,032 - INFO - HA_Low: 114.25 = min(L, HA_O, HA_C) = min(114.25, 114.4, 114.29)
+2025-05-02 22:15:00,033 - INFO - SUCCESS: Data collection complete for NVDA. Collected 742 candles.
+2025-05-02 22:15:00,034 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR NVDA =====
+2025-05-02 22:15:00,035 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,036 - INFO - Previous Close: 114.37
+2025-05-02 22:15:00,037 - INFO - Current Close: 114.29
+2025-05-02 22:15:00,037 - INFO - Price Change: -0.08
+2025-05-02 22:15:00,039 - INFO - Gain: 0, Loss: 0.08
+2025-05-02 22:15:00,039 - INFO - Previous RSI: 48.3, Previous RS: 0.93
+2025-05-02 22:15:00,041 - INFO - Average Gain: 0.0359
+2025-05-02 22:15:00,043 - INFO - Average Loss: 0.0416
+2025-05-02 22:15:00,044 - INFO - RS = 0.86
+2025-05-02 22:15:00,044 - INFO - RSI = 100 - (100 / (1 + 0.86)) = 46.3
+2025-05-02 22:15:00,044 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,044 - INFO - RSI(100) = 53.67
+2025-05-02 22:15:00,049 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,049 - INFO - Current High: 114.4
+2025-05-02 22:15:00,049 - INFO - Current Low: 114.25
+2025-05-02 22:15:00,049 - INFO - Previous Close: 114.37
+2025-05-02 22:15:00,049 - INFO - TR1 = High - Low = 114.4 - 114.25 = 0.15
+2025-05-02 22:15:00,049 - INFO - TR2 = |High - Prev Close| = |114.4 - 114.37| = 0.03
+2025-05-02 22:15:00,049 - INFO - TR3 = |Low - Prev Close| = |114.25 - 114.37| = 0.12
+2025-05-02 22:15:00,057 - INFO - True Range = max(0.15, 0.03, 0.12) = 0.15
+2025-05-02 22:15:00,057 - INFO - ATR(1) = 0.15
+2025-05-02 22:15:00,057 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,057 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,057 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,057 - INFO - Highest High: 115.03 (from candle #733)
+2025-05-02 22:15:00,057 - INFO - Lowest Low: 114.19 (from candle #720)
+2025-05-02 22:15:00,057 - INFO - ATR Value: 0.15
+2025-05-02 22:15:00,065 - INFO - Chandelier Exit Long = 115.03 - 2 ª 0.15 = 114.73
+2025-05-02 22:15:00,066 - INFO - Chandelier Exit Short = 114.19 + 2 ª 0.15 = 114.49
+2025-05-02 22:15:00,066 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR NVDA =====
+
+2025-05-02 22:15:00,074 - INFO - TSLA Raw Candle - Open: 288.79, High: 289.27, Low: 288.79, Close: 289.2
+2025-05-02 22:15:00,074 - INFO - Converting to Heikin Ashi for TSLA...
+2025-05-02 22:15:00,077 - INFO - HA_Open: 289.81 = (prev_HA_O + prev_HA_C) / 2 = (290.21 + 289.41) / 2
+2025-05-02 22:15:00,077 - INFO - HA_Close: 289.01 = (O + H + L + C) / 4 = (288.79 + 289.27 + 288.79 + 289.2) / 4
+2025-05-02 22:15:00,077 - INFO - HA_High: 289.81 = max(H, HA_O, HA_C) = max(289.27, 289.81, 289.01)
+2025-05-02 22:15:00,077 - INFO - HA_Low: 288.79 = min(L, HA_O, HA_C) = min(288.79, 289.81, 289.01)
+2025-05-02 22:15:00,077 - INFO - SUCCESS: Data collection complete for TSLA. Collected 742 candles.
+2025-05-02 22:15:00,077 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR TSLA =====
+2025-05-02 22:15:00,082 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,082 - INFO - Previous Close: 289.41
+2025-05-02 22:15:00,082 - INFO - Current Close: 289.01
+2025-05-02 22:15:00,082 - INFO - Price Change: -0.4
+2025-05-02 22:15:00,082 - INFO - Gain: 0, Loss: 0.4
+2025-05-02 22:15:00,082 - INFO - Previous RSI: 45.28, Previous RS: 0.83
+2025-05-02 22:15:00,082 - INFO - Average Gain: 0.0318
+2025-05-02 22:15:00,082 - INFO - Average Loss: 0.0544
+2025-05-02 22:15:00,082 - INFO - RS = 0.58
+2025-05-02 22:15:00,082 - INFO - RSI = 100 - (100 / (1 + 0.58)) = 36.87
+2025-05-02 22:15:00,082 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,090 - INFO - RSI(100) = 44.65
+2025-05-02 22:15:00,090 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,092 - INFO - Current High: 289.81
+2025-05-02 22:15:00,092 - INFO - Current Low: 288.79
+2025-05-02 22:15:00,092 - INFO - Previous Close: 289.41
+2025-05-02 22:15:00,092 - INFO - TR1 = High - Low = 289.81 - 288.79 = 1.02
+2025-05-02 22:15:00,092 - INFO - TR2 = |High - Prev Close| = |289.81 - 289.41| = 0.4
+2025-05-02 22:15:00,092 - INFO - TR3 = |Low - Prev Close| = |288.79 - 289.41| = 0.62
+2025-05-02 22:15:00,092 - INFO - True Range = max(1.02, 0.4, 0.62) = 1.02
+2025-05-02 22:15:00,092 - INFO - ATR(1) = 1.02
+2025-05-02 22:15:00,092 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,092 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,092 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,099 - INFO - Highest High: 294.78 (from candle #726)
+2025-05-02 22:15:00,099 - INFO - Lowest Low: 288.62 (from candle #740)
+2025-05-02 22:15:00,099 - INFO - ATR Value: 1.02
+2025-05-02 22:15:00,099 - INFO - Chandelier Exit Long = 294.78 - 2 ª 1.02 = 292.74
+2025-05-02 22:15:00,099 - INFO - Chandelier Exit Short = 288.62 + 2 ª 1.02 = 290.66
+2025-05-02 22:15:00,099 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR TSLA =====
+
+2025-05-02 22:15:00,104 - INFO - AMZN Raw Candle - Open: 189.96, High: 190.12, Low: 189.94, Close: 190.07
+2025-05-02 22:15:00,104 - INFO - Converting to Heikin Ashi for AMZN...
+2025-05-02 22:15:00,104 - INFO - HA_Open: 189.98 = (prev_HA_O + prev_HA_C) / 2 = (190.04 + 189.92) / 2
+2025-05-02 22:15:00,104 - INFO - HA_Close: 190.02 = (O + H + L + C) / 4 = (189.96 + 190.12 + 189.94 + 190.07) / 4
+2025-05-02 22:15:00,104 - INFO - HA_High: 190.12 = max(H, HA_O, HA_C) = max(190.12, 189.98, 190.02)
+2025-05-02 22:15:00,104 - INFO - HA_Low: 189.94 = min(L, HA_O, HA_C) = min(189.94, 189.98, 190.02)
+2025-05-02 22:15:00,104 - INFO - SUCCESS: Data collection complete for AMZN. Collected 747 candles.
+2025-05-02 22:15:00,104 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR AMZN =====
+2025-05-02 22:15:00,104 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,104 - INFO - Previous Close: 189.92
+2025-05-02 22:15:00,104 - INFO - Current Close: 190.02
+2025-05-02 22:15:00,104 - INFO - Price Change: 0.1
+2025-05-02 22:15:00,104 - INFO - Gain: 0.1, Loss: 0
+2025-05-02 22:15:00,104 - INFO - Previous RSI: 44.21, Previous RS: 0.79
+2025-05-02 22:15:00,104 - INFO - Average Gain: 0.0344
+2025-05-02 22:15:00,104 - INFO - Average Loss: 0.0384
+2025-05-02 22:15:00,104 - INFO - RS = 0.9
+2025-05-02 22:15:00,104 - INFO - RSI = 100 - (100 / (1 + 0.9)) = 47.28
+2025-05-02 22:15:00,104 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,104 - INFO - RSI(100) = 54.32
+2025-05-02 22:15:00,104 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,104 - INFO - Current High: 190.12
+2025-05-02 22:15:00,104 - INFO - Current Low: 189.94
+2025-05-02 22:15:00,104 - INFO - Previous Close: 189.92
+2025-05-02 22:15:00,104 - INFO - TR1 = High - Low = 190.12 - 189.94 = 0.18
+2025-05-02 22:15:00,104 - INFO - TR2 = |High - Prev Close| = |190.12 - 189.92| = 0.2
+2025-05-02 22:15:00,104 - INFO - TR3 = |Low - Prev Close| = |189.94 - 189.92| = 0.02
+2025-05-02 22:15:00,104 - INFO - True Range = max(0.18, 0.2, 0.02) = 0.2
+2025-05-02 22:15:00,104 - INFO - ATR(1) = 0.2
+2025-05-02 22:15:00,104 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,104 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,104 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,114 - INFO - Highest High: 191.43 (from candle #738)
+2025-05-02 22:15:00,114 - INFO - Lowest Low: 189.66 (from candle #744)
+2025-05-02 22:15:00,114 - INFO - ATR Value: 0.2
+2025-05-02 22:15:00,115 - INFO - Chandelier Exit Long = 191.43 - 2 ª 0.2 = 191.03
+2025-05-02 22:15:00,115 - INFO - Chandelier Exit Short = 189.66 + 2 ª 0.2 = 190.06
+2025-05-02 22:15:00,116 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR AMZN =====
+
+2025-05-02 22:15:00,116 - INFO - ARM Raw Candle - Open: 123.64, High: 123.69, Low: 123.59, Close: 123.69
+2025-05-02 22:15:00,116 - INFO - Converting to Heikin Ashi for ARM...
+2025-05-02 22:15:00,116 - INFO - HA_Open: 123.56 = (prev_HA_O + prev_HA_C) / 2 = (123.47 + 123.65) / 2
+2025-05-02 22:15:00,116 - INFO - HA_Close: 123.65 = (O + H + L + C) / 4 = (123.64 + 123.69 + 123.59 + 123.69) / 4
+2025-05-02 22:15:00,116 - INFO - HA_High: 123.69 = max(H, HA_O, HA_C) = max(123.69, 123.56, 123.65)
+2025-05-02 22:15:00,116 - INFO - HA_Low: 123.56 = min(L, HA_O, HA_C) = min(123.59, 123.56, 123.65)
+2025-05-02 22:15:00,116 - INFO - SUCCESS: Data collection complete for ARM. Collected 742 candles.
+2025-05-02 22:15:00,116 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR ARM =====
+2025-05-02 22:15:00,116 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,116 - INFO - Previous Close: 123.65
+2025-05-02 22:15:00,116 - INFO - Current Close: 123.65
+2025-05-02 22:15:00,116 - INFO - Price Change: 0.0
+2025-05-02 22:15:00,116 - INFO - Gain: 0, Loss: 0
+2025-05-02 22:15:00,116 - INFO - Previous RSI: 69.55, Previous RS: 2.28
+2025-05-02 22:15:00,116 - INFO - Average Gain: 0.0877
+2025-05-02 22:15:00,116 - INFO - Average Loss: 0.0384
+2025-05-02 22:15:00,116 - INFO - RS = 2.28
+2025-05-02 22:15:00,116 - INFO - RSI = 100 - (100 / (1 + 2.28)) = 69.55
+2025-05-02 22:15:00,116 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,116 - INFO - RSI(100) = 63.91
+2025-05-02 22:15:00,116 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,116 - INFO - Current High: 123.69
+2025-05-02 22:15:00,116 - INFO - Current Low: 123.56
+2025-05-02 22:15:00,116 - INFO - Previous Close: 123.65
+2025-05-02 22:15:00,116 - INFO - TR1 = High - Low = 123.69 - 123.56 = 0.13
+2025-05-02 22:15:00,116 - INFO - TR2 = |High - Prev Close| = |123.69 - 123.65| = 0.04
+2025-05-02 22:15:00,116 - INFO - TR3 = |Low - Prev Close| = |123.56 - 123.65| = 0.09
+2025-05-02 22:15:00,116 - INFO - True Range = max(0.13, 0.04, 0.09) = 0.13
+2025-05-02 22:15:00,116 - INFO - ATR(1) = 0.13
+2025-05-02 22:15:00,116 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,116 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,128 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,128 - INFO - Highest High: 123.8 (from candle #740)
+2025-05-02 22:15:00,128 - INFO - Lowest Low: 122.62 (from candle #720)
+2025-05-02 22:15:00,128 - INFO - ATR Value: 0.13
+2025-05-02 22:15:00,128 - INFO - Chandelier Exit Long = 123.8 - 2 ª 0.13 = 123.54
+2025-05-02 22:15:00,128 - INFO - Chandelier Exit Short = 122.62 + 2 ª 0.13 = 122.88
+2025-05-02 22:15:00,128 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR ARM =====
+
+2025-05-02 22:15:00,133 - INFO - UBER Raw Candle - Open: 84.65, High: 84.71, Low: 84.64, Close: 84.71
+2025-05-02 22:15:00,133 - INFO - Converting to Heikin Ashi for UBER...
+2025-05-02 22:15:00,133 - INFO - HA_Open: 84.73 = (prev_HA_O + prev_HA_C) / 2 = (84.76 + 84.7) / 2
+2025-05-02 22:15:00,133 - INFO - HA_Close: 84.68 = (O + H + L + C) / 4 = (84.65 + 84.71 + 84.64 + 84.71) / 4
+2025-05-02 22:15:00,133 - INFO - HA_High: 84.73 = max(H, HA_O, HA_C) = max(84.71, 84.73, 84.68)
+2025-05-02 22:15:00,133 - INFO - HA_Low: 84.64 = min(L, HA_O, HA_C) = min(84.64, 84.73, 84.68)
+2025-05-02 22:15:00,133 - INFO - SUCCESS: Data collection complete for UBER. Collected 742 candles.
+2025-05-02 22:15:00,133 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR UBER =====
+2025-05-02 22:15:00,133 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,133 - INFO - Previous Close: 84.7
+2025-05-02 22:15:00,133 - INFO - Current Close: 84.68
+2025-05-02 22:15:00,133 - INFO - Price Change: -0.02
+2025-05-02 22:15:00,133 - INFO - Gain: 0, Loss: 0.02
+2025-05-02 22:15:00,133 - INFO - Previous RSI: 61.78, Previous RS: 1.62
+2025-05-02 22:15:00,133 - INFO - Average Gain: 0.0621
+2025-05-02 22:15:00,133 - INFO - Average Loss: 0.0392
+2025-05-02 22:15:00,133 - INFO - RS = 1.58
+2025-05-02 22:15:00,133 - INFO - RSI = 100 - (100 / (1 + 1.58)) = 61.3
+2025-05-02 22:15:00,133 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,133 - INFO - RSI(100) = 62.81
+2025-05-02 22:15:00,133 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,133 - INFO - Current High: 84.73
+2025-05-02 22:15:00,133 - INFO - Current Low: 84.64
+2025-05-02 22:15:00,133 - INFO - Previous Close: 84.7
+2025-05-02 22:15:00,133 - INFO - TR1 = High - Low = 84.73 - 84.64 = 0.09
+2025-05-02 22:15:00,133 - INFO - TR2 = |High - Prev Close| = |84.73 - 84.7| = 0.03
+2025-05-02 22:15:00,133 - INFO - TR3 = |Low - Prev Close| = |84.64 - 84.7| = 0.06
+2025-05-02 22:15:00,133 - INFO - True Range = max(0.09, 0.03, 0.06) = 0.09
+2025-05-02 22:15:00,133 - INFO - ATR(1) = 0.09
+2025-05-02 22:15:00,133 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,133 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,133 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,133 - INFO - Highest High: 84.88 (from candle #739)
+2025-05-02 22:15:00,133 - INFO - Lowest Low: 84.38 (from candle #723)
+2025-05-02 22:15:00,143 - INFO - ATR Value: 0.09
+2025-05-02 22:15:00,143 - INFO - Chandelier Exit Long = 84.88 - 2 ª 0.09 = 84.7
+2025-05-02 22:15:00,143 - INFO - Chandelier Exit Short = 84.38 + 2 ª 0.09 = 84.56
+2025-05-02 22:15:00,143 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR UBER =====
+
+2025-05-02 22:15:00,143 - INFO - CCL Raw Candle - Open: 19.48, High: 19.49, Low: 19.48, Close: 19.49
+2025-05-02 22:15:00,147 - INFO - Converting to Heikin Ashi for CCL...
+2025-05-02 22:15:00,147 - INFO - HA_Open: 19.49 = (prev_HA_O + prev_HA_C) / 2 = (19.5 + 19.49) / 2
+2025-05-02 22:15:00,147 - INFO - HA_Close: 19.48 = (O + H + L + C) / 4 = (19.48 + 19.49 + 19.48 + 19.49) / 4
+2025-05-02 22:15:00,147 - INFO - HA_High: 19.49 = max(H, HA_O, HA_C) = max(19.49, 19.49, 19.48)
+2025-05-02 22:15:00,147 - INFO - HA_Low: 19.48 = min(L, HA_O, HA_C) = min(19.48, 19.49, 19.48)
+2025-05-02 22:15:00,147 - INFO - SUCCESS: Data collection complete for CCL. Collected 742 candles.
+2025-05-02 22:15:00,147 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR CCL =====
+2025-05-02 22:15:00,149 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,149 - INFO - Previous Close: 19.49
+2025-05-02 22:15:00,149 - INFO - Current Close: 19.48
+2025-05-02 22:15:00,150 - INFO - Price Change: -0.01
+2025-05-02 22:15:00,150 - INFO - Gain: 0, Loss: 0.01
+2025-05-02 22:15:00,150 - INFO - Previous RSI: 55.25, Previous RS: 1.23
+2025-05-02 22:15:00,150 - INFO - Average Gain: 0.0474
+2025-05-02 22:15:00,150 - INFO - Average Loss: 0.0388
+2025-05-02 22:15:00,150 - INFO - RS = 1.22
+2025-05-02 22:15:00,150 - INFO - RSI = 100 - (100 / (1 + 1.22)) = 55.0
+2025-05-02 22:15:00,150 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,150 - INFO - RSI(100) = 59.63
+2025-05-02 22:15:00,150 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,150 - INFO - Current High: 19.49
+2025-05-02 22:15:00,150 - INFO - Current Low: 19.48
+2025-05-02 22:15:00,150 - INFO - Previous Close: 19.49
+2025-05-02 22:15:00,150 - INFO - TR1 = High - Low = 19.49 - 19.48 = 0.01
+2025-05-02 22:15:00,150 - INFO - TR2 = |High - Prev Close| = |19.49 - 19.49| = 0.0
+2025-05-02 22:15:00,150 - INFO - TR3 = |Low - Prev Close| = |19.48 - 19.49| = 0.01
+2025-05-02 22:15:00,150 - INFO - True Range = max(0.01, 0.0, 0.01) = 0.01
+2025-05-02 22:15:00,150 - INFO - ATR(1) = 0.01
+2025-05-02 22:15:00,150 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,150 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,150 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,150 - INFO - Highest High: 19.6 (from candle #726)
+2025-05-02 22:15:00,150 - INFO - Lowest Low: 19.46 (from candle #736)
+2025-05-02 22:15:00,150 - INFO - ATR Value: 0.01
+2025-05-02 22:15:00,150 - INFO - Chandelier Exit Long = 19.6 - 2 ª 0.01 = 19.58
+2025-05-02 22:15:00,150 - INFO - Chandelier Exit Short = 19.46 + 2 ª 0.01 = 19.48
+2025-05-02 22:15:00,150 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR CCL =====
+
+2025-05-02 22:15:00,159 - INFO - ORCL Raw Candle - Open: 151.23, High: 151.28, Low: 151.23, Close: 151.28
+2025-05-02 22:15:00,159 - INFO - Converting to Heikin Ashi for ORCL...
+2025-05-02 22:15:00,159 - INFO - HA_Open: 151.28 = (prev_HA_O + prev_HA_C) / 2 = (151.27 + 151.3) / 2
+2025-05-02 22:15:00,159 - INFO - HA_Close: 151.25 = (O + H + L + C) / 4 = (151.23 + 151.28 + 151.23 + 151.28) / 4
+2025-05-02 22:15:00,159 - INFO - HA_High: 151.28 = max(H, HA_O, HA_C) = max(151.28, 151.28, 151.25)
+2025-05-02 22:15:00,161 - INFO - HA_Low: 151.23 = min(L, HA_O, HA_C) = min(151.23, 151.28, 151.25)
+2025-05-02 22:15:00,161 - INFO - SUCCESS: Data collection complete for ORCL. Collected 742 candles.
+2025-05-02 22:15:00,161 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR ORCL =====
+2025-05-02 22:15:00,161 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,161 - INFO - Previous Close: 151.3
+2025-05-02 22:15:00,161 - INFO - Current Close: 151.25
+2025-05-02 22:15:00,161 - INFO - Price Change: -0.05
+2025-05-02 22:15:00,161 - INFO - Gain: 0, Loss: 0.05
+2025-05-02 22:15:00,161 - INFO - Previous RSI: 52.92, Previous RS: 1.12
+2025-05-02 22:15:00,161 - INFO - Average Gain: 0.0432
+2025-05-02 22:15:00,161 - INFO - Average Loss: 0.0404
+2025-05-02 22:15:00,161 - INFO - RS = 1.07
+2025-05-02 22:15:00,163 - INFO - RSI = 100 - (100 / (1 + 1.07)) = 51.66
+2025-05-02 22:15:00,163 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,163 - INFO - RSI(100) = 59.75
+2025-05-02 22:15:00,163 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,164 - INFO - Current High: 151.28
+2025-05-02 22:15:00,164 - INFO - Current Low: 151.23
+2025-05-02 22:15:00,164 - INFO - Previous Close: 151.3
+2025-05-02 22:15:00,164 - INFO - TR1 = High - Low = 151.28 - 151.23 = 0.05
+2025-05-02 22:15:00,164 - INFO - TR2 = |High - Prev Close| = |151.28 - 151.3| = 0.02
+2025-05-02 22:15:00,164 - INFO - TR3 = |Low - Prev Close| = |151.23 - 151.3| = 0.07
+2025-05-02 22:15:00,164 - INFO - True Range = max(0.05, 0.02, 0.07) = 0.07
+2025-05-02 22:15:00,164 - INFO - ATR(1) = 0.07
+2025-05-02 22:15:00,166 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,166 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,166 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,166 - INFO - Highest High: 151.76 (from candle #734)
+2025-05-02 22:15:00,166 - INFO - Lowest Low: 150.96 (from candle #739)
+2025-05-02 22:15:00,166 - INFO - ATR Value: 0.07
+2025-05-02 22:15:00,166 - INFO - Chandelier Exit Long = 151.76 - 2 ª 0.07 = 151.62
+2025-05-02 22:15:00,166 - INFO - Chandelier Exit Short = 150.96 + 2 ª 0.07 = 151.1
+2025-05-02 22:15:00,166 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR ORCL =====
+
+2025-05-02 22:15:00,166 - INFO - COIN Raw Candle - Open: 205.22, High: 205.51, Low: 205.12, Close: 205.46
+2025-05-02 22:15:00,166 - INFO - Converting to Heikin Ashi for COIN...
+2025-05-02 22:15:00,166 - INFO - HA_Open: 205.67 = (prev_HA_O + prev_HA_C) / 2 = (205.8 + 205.55) / 2
+2025-05-02 22:15:00,166 - INFO - HA_Close: 205.33 = (O + H + L + C) / 4 = (205.22 + 205.51 + 205.12 + 205.46) / 4
+2025-05-02 22:15:00,166 - INFO - HA_High: 205.67 = max(H, HA_O, HA_C) = max(205.51, 205.67, 205.33)
+2025-05-02 22:15:00,166 - INFO - HA_Low: 205.12 = min(L, HA_O, HA_C) = min(205.12, 205.67, 205.33)
+2025-05-02 22:15:00,166 - INFO - SUCCESS: Data collection complete for COIN. Collected 742 candles.
+2025-05-02 22:15:00,174 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR COIN =====
+2025-05-02 22:15:00,174 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,174 - INFO - Previous Close: 205.55
+2025-05-02 22:15:00,174 - INFO - Current Close: 205.33
+2025-05-02 22:15:00,174 - INFO - Price Change: -0.22
+2025-05-02 22:15:00,174 - INFO - Gain: 0, Loss: 0.22
+2025-05-02 22:15:00,175 - INFO - Previous RSI: 42.57, Previous RS: 0.74
+2025-05-02 22:15:00,175 - INFO - Average Gain: 0.0285
+2025-05-02 22:15:00,175 - INFO - Average Loss: 0.0472
+2025-05-02 22:15:00,175 - INFO - RS = 0.6
+2025-05-02 22:15:00,175 - INFO - RSI = 100 - (100 / (1 + 0.6)) = 37.62
+2025-05-02 22:15:00,175 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,175 - INFO - RSI(100) = 45.53
+2025-05-02 22:15:00,175 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,175 - INFO - Current High: 205.67
+2025-05-02 22:15:00,175 - INFO - Current Low: 205.12
+2025-05-02 22:15:00,175 - INFO - Previous Close: 205.55
+2025-05-02 22:15:00,175 - INFO - TR1 = High - Low = 205.67 - 205.12 = 0.55
+2025-05-02 22:15:00,175 - INFO - TR2 = |High - Prev Close| = |205.67 - 205.55| = 0.12
+2025-05-02 22:15:00,175 - INFO - TR3 = |Low - Prev Close| = |205.12 - 205.55| = 0.43
+2025-05-02 22:15:00,175 - INFO - True Range = max(0.55, 0.12, 0.43) = 0.55
+2025-05-02 22:15:00,175 - INFO - ATR(1) = 0.55
+2025-05-02 22:15:00,175 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,178 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,178 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,178 - INFO - Highest High: 207.55 (from candle #727)
+2025-05-02 22:15:00,178 - INFO - Lowest Low: 205.05 (from candle #739)
+2025-05-02 22:15:00,179 - INFO - ATR Value: 0.55
+2025-05-02 22:15:00,179 - INFO - Chandelier Exit Long = 207.55 - 2 ª 0.55 = 206.45
+2025-05-02 22:15:00,179 - INFO - Chandelier Exit Short = 205.05 + 2 ª 0.55 = 206.15
+2025-05-02 22:15:00,179 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR COIN =====
+
+2025-05-02 22:15:00,183 - INFO - CVX Raw Candle - Open: 138.07, High: 138.11, Low: 138.05, Close: 138.11
+2025-05-02 22:15:00,183 - INFO - Converting to Heikin Ashi for CVX...
+2025-05-02 22:15:00,183 - INFO - HA_Open: 138.06 = (prev_HA_O + prev_HA_C) / 2 = (138.03 + 138.1) / 2
+2025-05-02 22:15:00,183 - INFO - HA_Close: 138.09 = (O + H + L + C) / 4 = (138.07 + 138.11 + 138.05 + 138.11) / 4
+2025-05-02 22:15:00,183 - INFO - HA_High: 138.11 = max(H, HA_O, HA_C) = max(138.11, 138.06, 138.09)
+2025-05-02 22:15:00,183 - INFO - HA_Low: 138.05 = min(L, HA_O, HA_C) = min(138.05, 138.06, 138.09)
+2025-05-02 22:15:00,183 - INFO - SUCCESS: Data collection complete for CVX. Collected 743 candles.
+2025-05-02 22:15:00,183 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR CVX =====
+2025-05-02 22:15:00,183 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,183 - INFO - Previous Close: 138.1
+2025-05-02 22:15:00,183 - INFO - Current Close: 138.09
+2025-05-02 22:15:00,183 - INFO - Price Change: -0.01
+2025-05-02 22:15:00,183 - INFO - Gain: 0, Loss: 0.01
+2025-05-02 22:15:00,183 - INFO - Previous RSI: 52.24, Previous RS: 1.09
+2025-05-02 22:15:00,183 - INFO - Average Gain: 0.042
+2025-05-02 22:15:00,183 - INFO - Average Loss: 0.0388
+2025-05-02 22:15:00,183 - INFO - RS = 1.08
+2025-05-02 22:15:00,183 - INFO - RSI = 100 - (100 / (1 + 1.08)) = 51.98
+2025-05-02 22:15:00,183 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,183 - INFO - RSI(100) = 52.15
+2025-05-02 22:15:00,183 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,183 - INFO - Current High: 138.11
+2025-05-02 22:15:00,183 - INFO - Current Low: 138.05
+2025-05-02 22:15:00,183 - INFO - Previous Close: 138.1
+2025-05-02 22:15:00,183 - INFO - TR1 = High - Low = 138.11 - 138.05 = 0.06
+2025-05-02 22:15:00,183 - INFO - TR2 = |High - Prev Close| = |138.11 - 138.1| = 0.01
+2025-05-02 22:15:00,183 - INFO - TR3 = |Low - Prev Close| = |138.05 - 138.1| = 0.05
+2025-05-02 22:15:00,183 - INFO - True Range = max(0.06, 0.01, 0.05) = 0.06
+2025-05-02 22:15:00,183 - INFO - ATR(1) = 0.06
+2025-05-02 22:15:00,183 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,183 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,183 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,183 - INFO - Highest High: 138.57 (from candle #732)
+2025-05-02 22:15:00,183 - INFO - Lowest Low: 137.74 (from candle #721)
+2025-05-02 22:15:00,183 - INFO - ATR Value: 0.06
+2025-05-02 22:15:00,183 - INFO - Chandelier Exit Long = 138.57 - 2 ª 0.06 = 138.45
+2025-05-02 22:15:00,183 - INFO - Chandelier Exit Short = 137.74 + 2 ª 0.06 = 137.86
+2025-05-02 22:15:00,192 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR CVX =====
+
+2025-05-02 22:15:00,192 - INFO - PYPL Raw Candle - Open: 67.41, High: 67.45, Low: 67.41, Close: 67.44
+2025-05-02 22:15:00,195 - INFO - Converting to Heikin Ashi for PYPL...
+2025-05-02 22:15:00,195 - INFO - HA_Open: 67.44 = (prev_HA_O + prev_HA_C) / 2 = (67.42 + 67.45) / 2
+2025-05-02 22:15:00,195 - INFO - HA_Close: 67.43 = (O + H + L + C) / 4 = (67.41 + 67.45 + 67.41 + 67.44) / 4
+2025-05-02 22:15:00,195 - INFO - HA_High: 67.45 = max(H, HA_O, HA_C) = max(67.45, 67.44, 67.43)
+2025-05-02 22:15:00,195 - INFO - HA_Low: 67.41 = min(L, HA_O, HA_C) = min(67.41, 67.44, 67.43)
+2025-05-02 22:15:00,195 - INFO - SUCCESS: Data collection complete for PYPL. Collected 743 candles.
+2025-05-02 22:15:00,195 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR PYPL =====
+2025-05-02 22:15:00,195 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,195 - INFO - Previous Close: 67.45
+2025-05-02 22:15:00,195 - INFO - Current Close: 67.43
+2025-05-02 22:15:00,195 - INFO - Price Change: -0.02
+2025-05-02 22:15:00,198 - INFO - Gain: 0, Loss: 0.02
+2025-05-02 22:15:00,198 - INFO - Previous RSI: 62.53, Previous RS: 1.67
+2025-05-02 22:15:00,198 - INFO - Average Gain: 0.0641
+2025-05-02 22:15:00,198 - INFO - Average Loss: 0.0392
+2025-05-02 22:15:00,200 - INFO - RS = 1.63
+2025-05-02 22:15:00,200 - INFO - RSI = 100 - (100 / (1 + 1.63)) = 62.05
+2025-05-02 22:15:00,200 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,200 - INFO - RSI(100) = 58.51
+2025-05-02 22:15:00,200 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,200 - INFO - Current High: 67.45
+2025-05-02 22:15:00,200 - INFO - Current Low: 67.41
+2025-05-02 22:15:00,200 - INFO - Previous Close: 67.45
+2025-05-02 22:15:00,200 - INFO - TR1 = High - Low = 67.45 - 67.41 = 0.04
+2025-05-02 22:15:00,200 - INFO - TR2 = |High - Prev Close| = |67.45 - 67.45| = 0.0
+2025-05-02 22:15:00,200 - INFO - TR3 = |Low - Prev Close| = |67.41 - 67.45| = 0.04
+2025-05-02 22:15:00,200 - INFO - True Range = max(0.04, 0.0, 0.04) = 0.04
+2025-05-02 22:15:00,200 - INFO - ATR(1) = 0.04
+2025-05-02 22:15:00,200 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,200 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,200 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,200 - INFO - Highest High: 67.76 (from candle #735)
+2025-05-02 22:15:00,200 - INFO - Lowest Low: 66.91 (from candle #723)
+2025-05-02 22:15:00,200 - INFO - ATR Value: 0.04
+2025-05-02 22:15:00,200 - INFO - Chandelier Exit Long = 67.76 - 2 ª 0.04 = 67.68
+2025-05-02 22:15:00,200 - INFO - Chandelier Exit Short = 66.91 + 2 ª 0.04 = 66.99
+2025-05-02 22:15:00,200 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR PYPL =====
+
+2025-05-02 22:15:00,200 - INFO - SCHW Raw Candle - Open: 83.2, High: 83.26, Low: 83.2, Close: 83.25
+2025-05-02 22:15:00,200 - INFO - Converting to Heikin Ashi for SCHW...
+2025-05-02 22:15:00,208 - INFO - HA_Open: 83.19 = (prev_HA_O + prev_HA_C) / 2 = (83.18 + 83.2) / 2
+2025-05-02 22:15:00,208 - INFO - HA_Close: 83.23 = (O + H + L + C) / 4 = (83.2 + 83.26 + 83.2 + 83.25) / 4
+2025-05-02 22:15:00,208 - INFO - HA_High: 83.26 = max(H, HA_O, HA_C) = max(83.26, 83.19, 83.23)
+2025-05-02 22:15:00,208 - INFO - HA_Low: 83.19 = min(L, HA_O, HA_C) = min(83.2, 83.19, 83.23)
+2025-05-02 22:15:00,208 - INFO - SUCCESS: Data collection complete for SCHW. Collected 743 candles.
+2025-05-02 22:15:00,208 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR SCHW =====
+2025-05-02 22:15:00,210 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,210 - INFO - Previous Close: 83.2
+2025-05-02 22:15:00,210 - INFO - Current Close: 83.23
+2025-05-02 22:15:00,210 - INFO - Price Change: 0.03
+2025-05-02 22:15:00,210 - INFO - Gain: 0.03, Loss: 0
+2025-05-02 22:15:00,210 - INFO - Previous RSI: 56.41, Previous RS: 1.29
+2025-05-02 22:15:00,210 - INFO - Average Gain: 0.0509
+2025-05-02 22:15:00,210 - INFO - Average Loss: 0.0384
+2025-05-02 22:15:00,210 - INFO - RS = 1.33
+2025-05-02 22:15:00,210 - INFO - RSI = 100 - (100 / (1 + 1.33)) = 56.99
+2025-05-02 22:15:00,210 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,210 - INFO - RSI(100) = 58.74
+2025-05-02 22:15:00,210 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,212 - INFO - Current High: 83.26
+2025-05-02 22:15:00,213 - INFO - Current Low: 83.19
+2025-05-02 22:15:00,213 - INFO - Previous Close: 83.2
+2025-05-02 22:15:00,213 - INFO - TR1 = High - Low = 83.26 - 83.19 = 0.07
+2025-05-02 22:15:00,213 - INFO - TR2 = |High - Prev Close| = |83.26 - 83.2| = 0.06
+2025-05-02 22:15:00,213 - INFO - TR3 = |Low - Prev Close| = |83.19 - 83.2| = 0.01
+2025-05-02 22:15:00,213 - INFO - True Range = max(0.07, 0.06, 0.01) = 0.07
+2025-05-02 22:15:00,213 - INFO - ATR(1) = 0.07
+2025-05-02 22:15:00,213 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,213 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,213 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,213 - INFO - Highest High: 83.42 (from candle #734)
+2025-05-02 22:15:00,213 - INFO - Lowest Low: 82.76 (from candle #721)
+2025-05-02 22:15:00,213 - INFO - ATR Value: 0.07
+2025-05-02 22:15:00,213 - INFO - Chandelier Exit Long = 83.42 - 2 ª 0.07 = 83.28
+2025-05-02 22:15:00,213 - INFO - Chandelier Exit Short = 82.76 + 2 ª 0.07 = 82.9
+2025-05-02 22:15:00,216 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR SCHW =====
+
+2025-05-02 22:15:00,216 - INFO - SHOP Raw Candle - Open: 98.84, High: 98.9, Low: 98.84, Close: 98.89
+2025-05-02 22:15:00,216 - INFO - Converting to Heikin Ashi for SHOP...
+2025-05-02 22:15:00,216 - INFO - HA_Open: 98.97 = (prev_HA_O + prev_HA_C) / 2 = (99.04 + 98.9) / 2
+2025-05-02 22:15:00,216 - INFO - HA_Close: 98.87 = (O + H + L + C) / 4 = (98.84 + 98.9 + 98.84 + 98.89) / 4
+2025-05-02 22:15:00,216 - INFO - HA_High: 98.97 = max(H, HA_O, HA_C) = max(98.9, 98.97, 98.87)
+2025-05-02 22:15:00,216 - INFO - HA_Low: 98.84 = min(L, HA_O, HA_C) = min(98.84, 98.97, 98.87)
+2025-05-02 22:15:00,216 - INFO - SUCCESS: Data collection complete for SHOP. Collected 743 candles.
+2025-05-02 22:15:00,216 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR SHOP =====
+2025-05-02 22:15:00,216 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,216 - INFO - Previous Close: 98.9
+2025-05-02 22:15:00,216 - INFO - Current Close: 98.87
+2025-05-02 22:15:00,216 - INFO - Price Change: -0.03
+2025-05-02 22:15:00,216 - INFO - Gain: 0, Loss: 0.03
+2025-05-02 22:15:00,216 - INFO - Previous RSI: 44.25, Previous RS: 0.79
+2025-05-02 22:15:00,216 - INFO - Average Gain: 0.0305
+2025-05-02 22:15:00,216 - INFO - Average Loss: 0.0396
+2025-05-02 22:15:00,216 - INFO - RS = 0.77
+2025-05-02 22:15:00,216 - INFO - RSI = 100 - (100 / (1 + 0.77)) = 43.5
+2025-05-02 22:15:00,216 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,224 - INFO - RSI(100) = 52.57
+2025-05-02 22:15:00,224 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,224 - INFO - Current High: 98.97
+2025-05-02 22:15:00,224 - INFO - Current Low: 98.84
+2025-05-02 22:15:00,224 - INFO - Previous Close: 98.9
+2025-05-02 22:15:00,224 - INFO - TR1 = High - Low = 98.97 - 98.84 = 0.13
+2025-05-02 22:15:00,224 - INFO - TR2 = |High - Prev Close| = |98.97 - 98.9| = 0.07
+2025-05-02 22:15:00,224 - INFO - TR3 = |Low - Prev Close| = |98.84 - 98.9| = 0.06
+2025-05-02 22:15:00,224 - INFO - True Range = max(0.13, 0.07, 0.06) = 0.13
+2025-05-02 22:15:00,227 - INFO - ATR(1) = 0.13
+2025-05-02 22:15:00,227 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,227 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,227 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,227 - INFO - Highest High: 99.86 (from candle #726)
+2025-05-02 22:15:00,227 - INFO - Lowest Low: 98.77 (from candle #741)
+2025-05-02 22:15:00,227 - INFO - ATR Value: 0.13
+2025-05-02 22:15:00,227 - INFO - Chandelier Exit Long = 99.86 - 2 ª 0.13 = 99.6
+2025-05-02 22:15:00,227 - INFO - Chandelier Exit Short = 98.77 + 2 ª 0.13 = 99.03
+2025-05-02 22:15:00,227 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR SHOP =====
+
+2025-05-02 22:15:00,227 - INFO - BABA Raw Candle - Open: 125.86, High: 125.89, Low: 125.85, Close: 125.89
+2025-05-02 22:15:00,227 - INFO - Converting to Heikin Ashi for BABA...
+2025-05-02 22:15:00,232 - INFO - HA_Open: 125.83 = (prev_HA_O + prev_HA_C) / 2 = (125.85 + 125.81) / 2
+2025-05-02 22:15:00,232 - INFO - HA_Close: 125.87 = (O + H + L + C) / 4 = (125.86 + 125.89 + 125.85 + 125.89) / 4
+2025-05-02 22:15:00,233 - INFO - HA_High: 125.89 = max(H, HA_O, HA_C) = max(125.89, 125.83, 125.87)
+2025-05-02 22:15:00,233 - INFO - HA_Low: 125.83 = min(L, HA_O, HA_C) = min(125.85, 125.83, 125.87)
+2025-05-02 22:15:00,233 - INFO - SUCCESS: Data collection complete for BABA. Collected 742 candles.
+2025-05-02 22:15:00,233 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR BABA =====
+2025-05-02 22:15:00,233 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,233 - INFO - Previous Close: 125.81
+2025-05-02 22:15:00,233 - INFO - Current Close: 125.87
+2025-05-02 22:15:00,233 - INFO - Price Change: 0.06
+2025-05-02 22:15:00,233 - INFO - Gain: 0.06, Loss: 0
+2025-05-02 22:15:00,233 - INFO - Previous RSI: 58.57, Previous RS: 1.41
+2025-05-02 22:15:00,233 - INFO - Average Gain: 0.0567
+2025-05-02 22:15:00,233 - INFO - Average Loss: 0.0384
+2025-05-02 22:15:00,237 - INFO - RS = 1.48
+2025-05-02 22:15:00,237 - INFO - RSI = 100 - (100 / (1 + 1.48)) = 59.62
+2025-05-02 22:15:00,237 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,237 - INFO - RSI(100) = 63.19
+2025-05-02 22:15:00,237 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,237 - INFO - Current High: 125.89
+2025-05-02 22:15:00,237 - INFO - Current Low: 125.83
+2025-05-02 22:15:00,237 - INFO - Previous Close: 125.81
+2025-05-02 22:15:00,237 - INFO - TR1 = High - Low = 125.89 - 125.83 = 0.06
+2025-05-02 22:15:00,237 - INFO - TR2 = |High - Prev Close| = |125.89 - 125.81| = 0.08
+2025-05-02 22:15:00,237 - INFO - TR3 = |Low - Prev Close| = |125.83 - 125.81| = 0.02
+2025-05-02 22:15:00,237 - INFO - True Range = max(0.06, 0.08, 0.02) = 0.08
+2025-05-02 22:15:00,237 - INFO - ATR(1) = 0.08
+2025-05-02 22:15:00,237 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,237 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,237 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,237 - INFO - Highest High: 126.21 (from candle #720)
+2025-05-02 22:15:00,240 - INFO - Lowest Low: 125.67 (from candle #722)
+2025-05-02 22:15:00,240 - INFO - ATR Value: 0.08
+2025-05-02 22:15:00,240 - INFO - Chandelier Exit Long = 126.21 - 2 ª 0.08 = 126.05
+2025-05-02 22:15:00,240 - INFO - Chandelier Exit Short = 125.67 + 2 ª 0.08 = 125.83
+2025-05-02 22:15:00,240 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR BABA =====
+
+2025-05-02 22:15:00,240 - INFO - DIS Raw Candle - Open: 92.67, High: 92.67, Low: 92.64, Close: 92.64
+2025-05-02 22:15:00,240 - INFO - Converting to Heikin Ashi for DIS...
+2025-05-02 22:15:00,240 - INFO - HA_Open: 92.73 = (prev_HA_O + prev_HA_C) / 2 = (92.77 + 92.68) / 2
+2025-05-02 22:15:00,240 - INFO - HA_Close: 92.66 = (O + H + L + C) / 4 = (92.67 + 92.67 + 92.64 + 92.64) / 4
+2025-05-02 22:15:00,244 - INFO - HA_High: 92.73 = max(H, HA_O, HA_C) = max(92.67, 92.73, 92.66)
+2025-05-02 22:15:00,245 - INFO - HA_Low: 92.64 = min(L, HA_O, HA_C) = min(92.64, 92.73, 92.66)
+2025-05-02 22:15:00,245 - INFO - SUCCESS: Data collection complete for DIS. Collected 743 candles.
+2025-05-02 22:15:00,245 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR DIS =====
+2025-05-02 22:15:00,245 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,245 - INFO - Previous Close: 92.68
+2025-05-02 22:15:00,245 - INFO - Current Close: 92.66
+2025-05-02 22:15:00,245 - INFO - Price Change: -0.02
+2025-05-02 22:15:00,245 - INFO - Gain: 0, Loss: 0.02
+2025-05-02 22:15:00,245 - INFO - Previous RSI: 49.29, Previous RS: 0.97
+2025-05-02 22:15:00,245 - INFO - Average Gain: 0.0373
+2025-05-02 22:15:00,245 - INFO - Average Loss: 0.0392
+2025-05-02 22:15:00,245 - INFO - RS = 0.95
+2025-05-02 22:15:00,245 - INFO - RSI = 100 - (100 / (1 + 0.95)) = 48.78
+2025-05-02 22:15:00,245 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,245 - INFO - RSI(100) = 56.25
+2025-05-02 22:15:00,245 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,245 - INFO - Current High: 92.73
+2025-05-02 22:15:00,245 - INFO - Current Low: 92.64
+2025-05-02 22:15:00,245 - INFO - Previous Close: 92.68
+2025-05-02 22:15:00,248 - INFO - TR1 = High - Low = 92.73 - 92.64 = 0.09
+2025-05-02 22:15:00,248 - INFO - TR2 = |High - Prev Close| = |92.73 - 92.68| = 0.05
+2025-05-02 22:15:00,248 - INFO - TR3 = |Low - Prev Close| = |92.64 - 92.68| = 0.04
+2025-05-02 22:15:00,250 - INFO - True Range = max(0.09, 0.05, 0.04) = 0.09
+2025-05-02 22:15:00,250 - INFO - ATR(1) = 0.09
+2025-05-02 22:15:00,250 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,250 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,250 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,250 - INFO - Highest High: 93.16 (from candle #734)
+2025-05-02 22:15:00,250 - INFO - Lowest Low: 92.62 (from candle #723)
+2025-05-02 22:15:00,250 - INFO - ATR Value: 0.09
+2025-05-02 22:15:00,250 - INFO - Chandelier Exit Long = 93.16 - 2 ª 0.09 = 92.98
+2025-05-02 22:15:00,250 - INFO - Chandelier Exit Short = 92.62 + 2 ª 0.09 = 92.8
+2025-05-02 22:15:00,250 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR DIS =====
+
+2025-05-02 22:15:00,256 - INFO - DAL Raw Candle - Open: 44.23, High: 44.25, Low: 44.2, Close: 44.2
+2025-05-02 22:15:00,256 - INFO - Converting to Heikin Ashi for DAL...
+2025-05-02 22:15:00,256 - INFO - HA_Open: 44.31 = (prev_HA_O + prev_HA_C) / 2 = (44.34 + 44.28) / 2
+2025-05-02 22:15:00,256 - INFO - HA_Close: 44.22 = (O + H + L + C) / 4 = (44.23 + 44.25 + 44.2 + 44.2) / 4
+2025-05-02 22:15:00,256 - INFO - HA_High: 44.31 = max(H, HA_O, HA_C) = max(44.25, 44.31, 44.22)
+2025-05-02 22:15:00,256 - INFO - HA_Low: 44.2 = min(L, HA_O, HA_C) = min(44.2, 44.31, 44.22)
+2025-05-02 22:15:00,256 - INFO - SUCCESS: Data collection complete for DAL. Collected 743 candles.
+2025-05-02 22:15:00,258 - INFO - SUCCESS: Data collection complete for all tickers. Trading mode enabled.
+2025-05-02 22:15:00,258 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR DAL =====
+2025-05-02 22:15:00,258 - INFO - Updating RSI(25)...
+2025-05-02 22:15:00,258 - INFO - Previous Close: 44.28
+2025-05-02 22:15:00,258 - INFO - Current Close: 44.22
+2025-05-02 22:15:00,258 - INFO - Price Change: -0.06
+2025-05-02 22:15:00,258 - INFO - Gain: 0, Loss: 0.06
+2025-05-02 22:15:00,258 - INFO - Previous RSI: 50.86, Previous RS: 1.03
+2025-05-02 22:15:00,258 - INFO - Average Gain: 0.0397
+2025-05-02 22:15:00,258 - INFO - Average Loss: 0.0408
+2025-05-02 22:15:00,258 - INFO - RS = 0.97
+2025-05-02 22:15:00,258 - INFO - RSI = 100 - (100 / (1 + 0.97)) = 49.34
+2025-05-02 22:15:00,258 - INFO - Updating RSI(100)...
+2025-05-02 22:15:00,258 - INFO - RSI(100) = 58.15
+2025-05-02 22:15:00,258 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:15:00,258 - INFO - Current High: 44.31
+2025-05-02 22:15:00,258 - INFO - Current Low: 44.2
+2025-05-02 22:15:00,258 - INFO - Previous Close: 44.28
+2025-05-02 22:15:00,258 - INFO - TR1 = High - Low = 44.31 - 44.2 = 0.11
+2025-05-02 22:15:00,258 - INFO - TR2 = |High - Prev Close| = |44.31 - 44.28| = 0.03
+2025-05-02 22:15:00,258 - INFO - TR3 = |Low - Prev Close| = |44.2 - 44.28| = 0.08
+2025-05-02 22:15:00,258 - INFO - True Range = max(0.11, 0.03, 0.08) = 0.11
+2025-05-02 22:15:00,264 - INFO - ATR(1) = 0.11
+2025-05-02 22:15:00,264 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:15:00,264 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:15:00,264 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:15:00,264 - INFO - Highest High: 44.72 (from candle #728)
+2025-05-02 22:15:00,264 - INFO - Lowest Low: 44.2 (from candle #742)
+2025-05-02 22:15:00,264 - INFO - ATR Value: 0.11
+2025-05-02 22:15:00,264 - INFO - Chandelier Exit Long = 44.72 - 2 ª 0.11 = 44.5
+2025-05-02 22:15:00,264 - INFO - Chandelier Exit Short = 44.2 + 2 ª 0.11 = 44.42
+2025-05-02 22:15:00,264 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR DAL =====
+
+2025-05-02 22:15:00,264 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for DAL at $44.20 | RSI: 49.34/58.15 | CE: 44.50/44.42
+2025-05-02 22:15:00,264 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of DAL at $44.20
+2025-05-02 22:15:00,264 - INFO - 
+===== HEIKIN ASHI CALCULATION VISUALIZATION FOR NVDA =====
+2025-05-02 22:15:00,272 - INFO - RAW OHLC DATA (Standard Candles):
+2025-05-02 22:15:00,272 - INFO - Index   Open        High        Low         Close       
+2025-05-02 22:15:00,272 - INFO - --------------------------------------------------------
+2025-05-02 22:15:00,272 - INFO - 733     113.63      116.24      113.74      114.55      
+2025-05-02 22:15:00,272 - INFO - 734     113.75      116.49      113.81      114.87      
+2025-05-02 22:15:00,272 - INFO - 735     114.26      115.87      113.65      115.01      
+2025-05-02 22:15:00,272 - INFO - 736     113.46      115.56      113.18      114.53      
+2025-05-02 22:15:00,272 - INFO - 737     113.99      115.97      113.72      114.08      
+2025-05-02 22:15:00,272 - INFO - 738     113.6       115.79      113.35      114.33      
+2025-05-02 22:15:00,272 - INFO - 739     113.81      115.81      113.58      114.39      
+2025-05-02 22:15:00,272 - INFO - 740     113.66      115.86      113.13      114.86      
+2025-05-02 22:15:00,272 - INFO - 741     113.58      115.07      113.24      114.34      
+2025-05-02 22:15:00,272 - INFO - 742     113.52      115.67      113.3       113.8       
+2025-05-02 22:15:00,272 - INFO - 
+HEIKIN ASHI CONVERSION:
+2025-05-02 22:15:00,272 - INFO - Index   HA Open     HA High     HA Low      HA Close    Formula Used                  
+2025-05-02 22:15:00,272 - INFO - --------------------------------------------------------------------------------
+2025-05-02 22:15:00,272 - INFO - 733     114.75      114.94      114.75      114.87      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 734     114.81      115.03      114.81      114.94      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 735     114.87      114.93      114.67      114.82      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 736     114.85      114.85      114.4       114.59      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 737     114.72      114.72      114.33      114.46      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 738     114.59      114.59      114.37      114.49      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 739     114.54      114.54      114.27      114.41      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 740     114.47      114.53      114.24      114.41      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 741     114.44      114.51      114.22      114.37      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,272 - INFO - 742     114.4       114.4       114.25      114.29      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:15:00,280 - INFO - 
+TECHNICAL INDICATORS:
+2025-05-02 22:15:00,280 - INFO - RSI(25): 46.3
+2025-05-02 22:15:00,280 - INFO - RSI(100): 53.67
+2025-05-02 22:15:00,280 - INFO - ATR(1): 0.15
+2025-05-02 22:15:00,282 - INFO - 
+CHANDELIER EXIT CALCULATION:
+2025-05-02 22:15:00,283 - INFO - ATR Period: 1, ATR Multiplier: 2
+2025-05-02 22:15:00,283 - INFO - Chandelier Exit Long: 114.73 = Max High - (2 ª ATR)
+2025-05-02 22:15:00,283 - INFO - Chandelier Exit Short: 114.49 = Min Low + (2 ª ATR)
+2025-05-02 22:15:00,283 - INFO - 
+TRADING SIGNAL ASSESSMENT:
+2025-05-02 22:15:00,283 - INFO - LONG Signal Conditions:
+2025-05-02 22:15:00,297 - INFO - 
+SHORT Signal Conditions:
+2025-05-02 22:15:00,308 - INFO - ===== END VISUALIZATION FOR NVDA =====
+
+2025-05-02 22:15:00,308 - INFO - Next candle check scheduled for 15:20:00 (299 seconds from now)
+2025-05-02 22:15:00,579 - ERROR - Error 321: Error validating request.-'bF' : cause - The API interface is currently in Read-Only mode.
+2025-05-02 22:15:03,030 - INFO - No active positions
+2025-05-02 22:15:08,110 - INFO - No active positions
+2025-05-02 22:15:13,212 - INFO - No active positions
+2025-05-02 22:15:18,305 - INFO - No active positions
+2025-05-02 22:15:23,407 - INFO - No active positions
+2025-05-02 22:15:28,507 - INFO - No active positions
+2025-05-02 22:15:33,614 - INFO - No active positions
+2025-05-02 22:15:38,683 - INFO - No active positions
+2025-05-02 22:15:43,761 - INFO - No active positions
+2025-05-02 22:15:48,816 - INFO - No active positions
+2025-05-02 22:15:53,885 - INFO - No active positions
+2025-05-02 22:15:58,974 - INFO - No active positions
+2025-05-02 22:16:04,045 - INFO - No active positions
+2025-05-02 22:16:09,099 - INFO - No active positions
+2025-05-02 22:16:14,165 - INFO - No active positions
+2025-05-02 22:16:19,244 - INFO - No active positions
+2025-05-02 22:16:24,321 - INFO - No active positions
+2025-05-02 22:16:29,402 - INFO - No active positions
+2025-05-02 22:16:34,470 - INFO - No active positions
+2025-05-02 22:16:39,546 - INFO - No active positions
+2025-05-02 22:16:44,621 - INFO - No active positions
+2025-05-02 22:16:49,714 - INFO - No active positions
+2025-05-02 22:16:54,789 - INFO - No active positions
+2025-05-02 22:16:59,872 - INFO - No active positions
+2025-05-02 22:17:04,965 - INFO - No active positions
+2025-05-02 22:17:10,024 - INFO - No active positions
+2025-05-02 22:17:15,099 - INFO - No active positions
+2025-05-02 22:17:20,174 - INFO - No active positions
+2025-05-02 22:17:25,260 - INFO - No active positions
+2025-05-02 22:17:30,327 - INFO - No active positions
+2025-05-02 22:17:35,419 - INFO - No active positions
+2025-05-02 22:17:40,549 - INFO - No active positions
+2025-05-02 22:17:45,629 - INFO - No active positions
+2025-05-02 22:17:50,717 - INFO - No active positions
+2025-05-02 22:17:55,793 - INFO - No active positions
+2025-05-02 22:18:00,885 - INFO - No active positions
+2025-05-02 22:18:05,977 - INFO - No active positions
+2025-05-02 22:18:11,039 - INFO - No active positions
+2025-05-02 22:18:16,096 - INFO - No active positions
+2025-05-02 22:18:21,171 - INFO - No active positions
+2025-05-02 22:18:26,264 - INFO - No active positions
+2025-05-02 22:18:31,348 - INFO - No active positions
+2025-05-02 22:18:36,425 - INFO - No active positions
+2025-05-02 22:18:41,506 - INFO - No active positions
+2025-05-02 22:18:46,647 - INFO - No active positions
+2025-05-02 22:18:51,744 - INFO - No active positions
+2025-05-02 22:18:56,823 - INFO - No active positions
+2025-05-02 22:19:01,887 - INFO - No active positions
+2025-05-02 22:19:06,965 - INFO - No active positions
+2025-05-02 22:19:12,028 - INFO - No active positions
+2025-05-02 22:19:17,106 - INFO - No active positions
+2025-05-02 22:19:22,162 - INFO - No active positions
+2025-05-02 22:19:27,232 - INFO - No active positions
+2025-05-02 22:19:32,291 - INFO - No active positions
+2025-05-02 22:19:37,358 - INFO - No active positions
+2025-05-02 22:19:42,428 - INFO - No active positions
+2025-05-02 22:19:47,508 - INFO - No active positions
+2025-05-02 22:19:52,592 - INFO - No active positions
+2025-05-02 22:19:57,662 - INFO - No active positions
+2025-05-02 22:20:00,017 - INFO - Processing candle at exact interval: 15:20:00
+2025-05-02 22:20:00,017 - INFO - NVDA Raw Candle - Open: 114.31, High: 114.52, Low: 114.3, Close: 114.48
+2025-05-02 22:20:00,017 - INFO - Converting to Heikin Ashi for NVDA...
+2025-05-02 22:20:00,017 - INFO - HA_Open: 114.35 = (prev_HA_O + prev_HA_C) / 2 = (114.4 + 114.29) / 2
+2025-05-02 22:20:00,017 - INFO - HA_Close: 114.4 = (O + H + L + C) / 4 = (114.31 + 114.52 + 114.3 + 114.48) / 4
+2025-05-02 22:20:00,017 - INFO - HA_High: 114.52 = max(H, HA_O, HA_C) = max(114.52, 114.35, 114.4)
+2025-05-02 22:20:00,017 - INFO - HA_Low: 114.3 = min(L, HA_O, HA_C) = min(114.3, 114.35, 114.4)
+2025-05-02 22:20:00,025 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR NVDA =====
+2025-05-02 22:20:00,025 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,025 - INFO - Previous Close: 114.29
+2025-05-02 22:20:00,025 - INFO - Current Close: 114.4
+2025-05-02 22:20:00,025 - INFO - Price Change: 0.11
+2025-05-02 22:20:00,025 - INFO - Gain: 0.11, Loss: 0
+2025-05-02 22:20:00,025 - INFO - Previous RSI: 46.3, Previous RS: 0.86
+2025-05-02 22:20:00,033 - INFO - Average Gain: 0.0375
+2025-05-02 22:20:00,034 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,034 - INFO - RS = 0.98
+2025-05-02 22:20:00,034 - INFO - RSI = 100 - (100 / (1 + 0.98)) = 49.41
+2025-05-02 22:20:00,034 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,034 - INFO - RSI(100) = 55.93
+2025-05-02 22:20:00,034 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,041 - INFO - Current High: 114.52
+2025-05-02 22:20:00,041 - INFO - Current Low: 114.3
+2025-05-02 22:20:00,041 - INFO - Previous Close: 114.29
+2025-05-02 22:20:00,041 - INFO - TR1 = High - Low = 114.52 - 114.3 = 0.22
+2025-05-02 22:20:00,041 - INFO - TR2 = |High - Prev Close| = |114.52 - 114.29| = 0.23
+2025-05-02 22:20:00,041 - INFO - TR3 = |Low - Prev Close| = |114.3 - 114.29| = 0.01
+2025-05-02 22:20:00,041 - INFO - True Range = max(0.22, 0.23, 0.01) = 0.23
+2025-05-02 22:20:00,041 - INFO - ATR(1) = 0.23
+2025-05-02 22:20:00,049 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,049 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,049 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,049 - INFO - Highest High: 115.03 (from candle #733)
+2025-05-02 22:20:00,049 - INFO - Lowest Low: 114.22 (from candle #721)
+2025-05-02 22:20:00,049 - INFO - ATR Value: 0.23
+2025-05-02 22:20:00,049 - INFO - Chandelier Exit Long = 115.03 - 2 ª 0.23 = 114.57
+2025-05-02 22:20:00,058 - INFO - Chandelier Exit Short = 114.22 + 2 ª 0.23 = 114.68
+2025-05-02 22:20:00,058 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR NVDA =====
+
+2025-05-02 22:20:00,068 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for NVDA at $114.48 | RSI: 49.41/55.93 | CE: 114.57/114.68
+2025-05-02 22:20:00,075 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of NVDA at $114.30
+2025-05-02 22:20:00,075 - INFO - TSLA Raw Candle - Open: 289.19, High: 289.65, Low: 288.67, Close: 289.23
+2025-05-02 22:20:00,075 - INFO - Converting to Heikin Ashi for TSLA...
+2025-05-02 22:20:00,075 - INFO - HA_Open: 289.41 = (prev_HA_O + prev_HA_C) / 2 = (289.81 + 289.01) / 2
+2025-05-02 22:20:00,075 - INFO - HA_Close: 289.19 = (O + H + L + C) / 4 = (289.19 + 289.65 + 288.67 + 289.23) / 4
+2025-05-02 22:20:00,084 - INFO - HA_High: 289.65 = max(H, HA_O, HA_C) = max(289.65, 289.41, 289.19)
+2025-05-02 22:20:00,084 - INFO - HA_Low: 288.67 = min(L, HA_O, HA_C) = min(288.67, 289.41, 289.19)
+2025-05-02 22:20:00,084 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR TSLA =====
+2025-05-02 22:20:00,084 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,084 - INFO - Previous Close: 289.01
+2025-05-02 22:20:00,084 - INFO - Current Close: 289.19
+2025-05-02 22:20:00,091 - INFO - Price Change: 0.18
+2025-05-02 22:20:00,091 - INFO - Gain: 0.18, Loss: 0
+2025-05-02 22:20:00,091 - INFO - Previous RSI: 36.87, Previous RS: 0.58
+2025-05-02 22:20:00,091 - INFO - Average Gain: 0.0296
+2025-05-02 22:20:00,091 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,091 - INFO - RS = 0.77
+2025-05-02 22:20:00,096 - INFO - RSI = 100 - (100 / (1 + 0.77)) = 43.55
+2025-05-02 22:20:00,102 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,104 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,106 - INFO - RSI(100) = 49.71
+2025-05-02 22:20:00,108 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,110 - INFO - Current High: 289.65
+2025-05-02 22:20:00,110 - INFO - Current Low: 288.67
+2025-05-02 22:20:00,110 - INFO - Previous Close: 289.01
+2025-05-02 22:20:00,110 - INFO - TR1 = High - Low = 289.65 - 288.67 = 0.98
+2025-05-02 22:20:00,110 - INFO - TR2 = |High - Prev Close| = |289.65 - 289.01| = 0.64
+2025-05-02 22:20:00,110 - INFO - TR3 = |Low - Prev Close| = |288.67 - 289.01| = 0.34
+2025-05-02 22:20:00,115 - INFO - True Range = max(0.98, 0.64, 0.34) = 0.98
+2025-05-02 22:20:00,116 - INFO - ATR(1) = 0.98
+2025-05-02 22:20:00,116 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,116 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,116 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,116 - INFO - Highest High: 294.78 (from candle #726)
+2025-05-02 22:20:00,124 - INFO - Lowest Low: 288.62 (from candle #740)
+2025-05-02 22:20:00,126 - INFO - ATR Value: 0.98
+2025-05-02 22:20:00,127 - INFO - Chandelier Exit Long = 294.78 - 2 ª 0.98 = 292.82
+2025-05-02 22:20:00,127 - INFO - Chandelier Exit Short = 288.62 + 2 ª 0.98 = 290.58
+2025-05-02 22:20:00,127 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR TSLA =====
+
+2025-05-02 22:20:00,141 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for TSLA at $289.23 | RSI: 43.55/49.71 | CE: 292.82/290.58
+2025-05-02 22:20:00,141 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of TSLA at $288.67
+2025-05-02 22:20:00,141 - INFO - AMZN Raw Candle - Open: 190.03, High: 190.44, Low: 190.02, Close: 190.33
+2025-05-02 22:20:00,141 - INFO - Converting to Heikin Ashi for AMZN...
+2025-05-02 22:20:00,141 - INFO - HA_Open: 190.0 = (prev_HA_O + prev_HA_C) / 2 = (189.98 + 190.02) / 2
+2025-05-02 22:20:00,141 - INFO - HA_Close: 190.21 = (O + H + L + C) / 4 = (190.03 + 190.44 + 190.02 + 190.33) / 4
+2025-05-02 22:20:00,141 - INFO - HA_High: 190.44 = max(H, HA_O, HA_C) = max(190.44, 190.0, 190.21)
+2025-05-02 22:20:00,149 - INFO - HA_Low: 190.0 = min(L, HA_O, HA_C) = min(190.02, 190.0, 190.21)
+2025-05-02 22:20:00,150 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR AMZN =====
+2025-05-02 22:20:00,150 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,154 - INFO - Previous Close: 190.02
+2025-05-02 22:20:00,154 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,154 - INFO - Current Close: 190.21
+2025-05-02 22:20:00,154 - INFO - Price Change: 0.19
+2025-05-02 22:20:00,157 - INFO - Gain: 0.19, Loss: 0
+2025-05-02 22:20:00,157 - INFO - Previous RSI: 47.28, Previous RS: 0.9
+2025-05-02 22:20:00,157 - INFO - Average Gain: 0.042
+2025-05-02 22:20:00,157 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,157 - INFO - RS = 1.09
+2025-05-02 22:20:00,157 - INFO - RSI = 100 - (100 / (1 + 1.09)) = 52.26
+2025-05-02 22:20:00,157 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,157 - INFO - RSI(100) = 58.0
+2025-05-02 22:20:00,157 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,157 - INFO - Current High: 190.44
+2025-05-02 22:20:00,157 - INFO - Current Low: 190.0
+2025-05-02 22:20:00,157 - INFO - Previous Close: 190.02
+2025-05-02 22:20:00,166 - INFO - TR1 = High - Low = 190.44 - 190.0 = 0.44
+2025-05-02 22:20:00,166 - INFO - TR2 = |High - Prev Close| = |190.44 - 190.02| = 0.42
+2025-05-02 22:20:00,166 - INFO - TR3 = |Low - Prev Close| = |190.0 - 190.02| = 0.02
+2025-05-02 22:20:00,166 - INFO - True Range = max(0.44, 0.42, 0.02) = 0.44
+2025-05-02 22:20:00,166 - INFO - ATR(1) = 0.44
+2025-05-02 22:20:00,166 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,166 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,166 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,166 - INFO - Highest High: 191.43 (from candle #738)
+2025-05-02 22:20:00,166 - INFO - Lowest Low: 189.66 (from candle #744)
+2025-05-02 22:20:00,175 - INFO - ATR Value: 0.44
+2025-05-02 22:20:00,175 - INFO - Chandelier Exit Long = 191.43 - 2 ª 0.44 = 190.55
+2025-05-02 22:20:00,175 - INFO - Chandelier Exit Short = 189.66 + 2 ª 0.44 = 190.54
+2025-05-02 22:20:00,175 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR AMZN =====
+
+2025-05-02 22:20:00,182 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for AMZN at $190.33 | RSI: 52.26/58.00 | CE: 190.55/190.54
+2025-05-02 22:20:00,182 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of AMZN at $190.00
+2025-05-02 22:20:00,182 - INFO - ARM Raw Candle - Open: 123.69, High: 123.84, Low: 123.62, Close: 123.84
+2025-05-02 22:20:00,182 - INFO - Converting to Heikin Ashi for ARM...
+2025-05-02 22:20:00,191 - INFO - HA_Open: 123.61 = (prev_HA_O + prev_HA_C) / 2 = (123.56 + 123.65) / 2
+2025-05-02 22:20:00,191 - INFO - HA_Close: 123.75 = (O + H + L + C) / 4 = (123.69 + 123.84 + 123.62 + 123.84) / 4
+2025-05-02 22:20:00,191 - INFO - HA_High: 123.84 = max(H, HA_O, HA_C) = max(123.84, 123.61, 123.75)
+2025-05-02 22:20:00,191 - INFO - HA_Low: 123.61 = min(L, HA_O, HA_C) = min(123.62, 123.61, 123.75)
+2025-05-02 22:20:00,191 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR ARM =====
+2025-05-02 22:20:00,191 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,191 - INFO - Previous Close: 123.65
+2025-05-02 22:20:00,191 - INFO - Current Close: 123.75
+2025-05-02 22:20:00,191 - INFO - Price Change: 0.1
+2025-05-02 22:20:00,191 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,199 - INFO - Gain: 0.1, Loss: 0
+2025-05-02 22:20:00,199 - INFO - Previous RSI: 69.55, Previous RS: 2.28
+2025-05-02 22:20:00,200 - INFO - Average Gain: 0.0917
+2025-05-02 22:20:00,200 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,200 - INFO - RS = 2.39
+2025-05-02 22:20:00,204 - INFO - RSI = 100 - (100 / (1 + 2.39)) = 70.49
+2025-05-02 22:20:00,204 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,205 - INFO - RSI(100) = 65.18
+2025-05-02 22:20:00,205 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,205 - INFO - Current High: 123.84
+2025-05-02 22:20:00,207 - INFO - Current Low: 123.61
+2025-05-02 22:20:00,207 - INFO - Previous Close: 123.65
+2025-05-02 22:20:00,207 - INFO - TR1 = High - Low = 123.84 - 123.61 = 0.23
+2025-05-02 22:20:00,207 - INFO - TR2 = |High - Prev Close| = |123.84 - 123.65| = 0.19
+2025-05-02 22:20:00,207 - INFO - TR3 = |Low - Prev Close| = |123.61 - 123.65| = 0.04
+2025-05-02 22:20:00,207 - INFO - True Range = max(0.23, 0.19, 0.04) = 0.23
+2025-05-02 22:20:00,207 - INFO - ATR(1) = 0.23
+2025-05-02 22:20:00,207 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,207 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,207 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,216 - INFO - Highest High: 123.84 (from candle #742)
+2025-05-02 22:20:00,216 - INFO - Lowest Low: 122.63 (from candle #722)
+2025-05-02 22:20:00,217 - INFO - ATR Value: 0.23
+2025-05-02 22:20:00,217 - INFO - Chandelier Exit Long = 123.84 - 2 ª 0.23 = 123.38
+2025-05-02 22:20:00,217 - INFO - Chandelier Exit Short = 122.63 + 2 ª 0.23 = 123.09
+2025-05-02 22:20:00,217 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR ARM =====
+
+2025-05-02 22:20:00,224 - INFO - UBER Raw Candle - Open: 84.7, High: 84.76, Low: 84.6, Close: 84.71
+2025-05-02 22:20:00,230 - INFO - Converting to Heikin Ashi for UBER...
+2025-05-02 22:20:00,232 - INFO - HA_Open: 84.7 = (prev_HA_O + prev_HA_C) / 2 = (84.73 + 84.68) / 2
+2025-05-02 22:20:00,232 - INFO - HA_Close: 84.69 = (O + H + L + C) / 4 = (84.7 + 84.76 + 84.6 + 84.71) / 4
+2025-05-02 22:20:00,232 - INFO - HA_High: 84.76 = max(H, HA_O, HA_C) = max(84.76, 84.7, 84.69)
+2025-05-02 22:20:00,232 - INFO - HA_Low: 84.6 = min(L, HA_O, HA_C) = min(84.6, 84.7, 84.69)
+2025-05-02 22:20:00,232 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR UBER =====
+2025-05-02 22:20:00,232 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,232 - INFO - Previous Close: 84.68
+2025-05-02 22:20:00,232 - INFO - Current Close: 84.69
+2025-05-02 22:20:00,232 - INFO - Price Change: 0.01
+2025-05-02 22:20:00,232 - INFO - Gain: 0.01, Loss: 0
+2025-05-02 22:20:00,232 - INFO - Previous RSI: 61.3, Previous RS: 1.58
+2025-05-02 22:20:00,240 - INFO - Average Gain: 0.0612
+2025-05-02 22:20:00,240 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,240 - INFO - RS = 1.59
+2025-05-02 22:20:00,240 - INFO - RSI = 100 - (100 / (1 + 1.59)) = 61.45
+2025-05-02 22:20:00,240 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,240 - INFO - RSI(100) = 62.95
+2025-05-02 22:20:00,240 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,240 - INFO - Current High: 84.76
+2025-05-02 22:20:00,240 - INFO - Current Low: 84.6
+2025-05-02 22:20:00,240 - INFO - Previous Close: 84.68
+2025-05-02 22:20:00,240 - INFO - TR1 = High - Low = 84.76 - 84.6 = 0.16
+2025-05-02 22:20:00,249 - INFO - TR2 = |High - Prev Close| = |84.76 - 84.68| = 0.08
+2025-05-02 22:20:00,249 - INFO - TR3 = |Low - Prev Close| = |84.6 - 84.68| = 0.08
+2025-05-02 22:20:00,249 - INFO - True Range = max(0.16, 0.08, 0.08) = 0.16
+2025-05-02 22:20:00,249 - INFO - ATR(1) = 0.16
+2025-05-02 22:20:00,249 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,249 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,249 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,249 - INFO - Highest High: 84.88 (from candle #739)
+2025-05-02 22:20:00,249 - INFO - Lowest Low: 84.38 (from candle #723)
+2025-05-02 22:20:00,249 - INFO - ATR Value: 0.16
+2025-05-02 22:20:00,257 - INFO - Chandelier Exit Long = 84.88 - 2 ª 0.16 = 84.56
+2025-05-02 22:20:00,257 - INFO - Chandelier Exit Short = 84.38 + 2 ª 0.16 = 84.7
+2025-05-02 22:20:00,257 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR UBER =====
+
+2025-05-02 22:20:00,268 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for UBER at $84.71 | RSI: 61.45/62.95 | CE: 84.56/84.70
+2025-05-02 22:20:00,269 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of UBER at $84.60
+2025-05-02 22:20:00,269 - INFO - CCL Raw Candle - Open: 19.49, High: 19.51, Low: 19.49, Close: 19.49
+2025-05-02 22:20:00,269 - INFO - Converting to Heikin Ashi for CCL...
+2025-05-02 22:20:00,273 - INFO - HA_Open: 19.49 = (prev_HA_O + prev_HA_C) / 2 = (19.49 + 19.48) / 2
+2025-05-02 22:20:00,273 - INFO - HA_Close: 19.49 = (O + H + L + C) / 4 = (19.49 + 19.51 + 19.49 + 19.49) / 4
+2025-05-02 22:20:00,273 - INFO - HA_High: 19.51 = max(H, HA_O, HA_C) = max(19.51, 19.49, 19.49)
+2025-05-02 22:20:00,273 - INFO - HA_Low: 19.49 = min(L, HA_O, HA_C) = min(19.49, 19.49, 19.49)
+2025-05-02 22:20:00,273 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR CCL =====
+2025-05-02 22:20:00,273 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,273 - INFO - Previous Close: 19.48
+2025-05-02 22:20:00,273 - INFO - Current Close: 19.49
+2025-05-02 22:20:00,273 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,273 - INFO - Price Change: 0.01
+2025-05-02 22:20:00,282 - INFO - Gain: 0.01, Loss: 0
+2025-05-02 22:20:00,282 - INFO - Previous RSI: 55.0, Previous RS: 1.22
+2025-05-02 22:20:00,282 - INFO - Average Gain: 0.0473
+2025-05-02 22:20:00,282 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,282 - INFO - RS = 1.23
+2025-05-02 22:20:00,282 - INFO - RSI = 100 - (100 / (1 + 1.23)) = 55.21
+2025-05-02 22:20:00,282 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,282 - INFO - RSI(100) = 59.79
+2025-05-02 22:20:00,282 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,289 - INFO - Current High: 19.51
+2025-05-02 22:20:00,289 - INFO - Current Low: 19.49
+2025-05-02 22:20:00,289 - INFO - Previous Close: 19.48
+2025-05-02 22:20:00,289 - INFO - TR1 = High - Low = 19.51 - 19.49 = 0.02
+2025-05-02 22:20:00,289 - INFO - TR2 = |High - Prev Close| = |19.51 - 19.48| = 0.03
+2025-05-02 22:20:00,289 - INFO - TR3 = |Low - Prev Close| = |19.49 - 19.48| = 0.01
+2025-05-02 22:20:00,289 - INFO - True Range = max(0.02, 0.03, 0.01) = 0.03
+2025-05-02 22:20:00,289 - INFO - ATR(1) = 0.03
+2025-05-02 22:20:00,289 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,289 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,289 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,298 - INFO - Highest High: 19.6 (from candle #726)
+2025-05-02 22:20:00,298 - INFO - Lowest Low: 19.46 (from candle #736)
+2025-05-02 22:20:00,299 - INFO - ATR Value: 0.03
+2025-05-02 22:20:00,299 - INFO - Chandelier Exit Long = 19.6 - 2 ª 0.03 = 19.54
+2025-05-02 22:20:00,299 - INFO - Chandelier Exit Short = 19.46 + 2 ª 0.03 = 19.52
+2025-05-02 22:20:00,299 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR CCL =====
+
+2025-05-02 22:20:00,309 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for CCL at $19.49 | RSI: 55.21/59.79 | CE: 19.54/19.52
+2025-05-02 22:20:00,310 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of CCL at $19.49
+2025-05-02 22:20:00,310 - INFO - ORCL Raw Candle - Open: 151.28, High: 151.55, Low: 151.26, Close: 151.52
+2025-05-02 22:20:00,310 - INFO - Converting to Heikin Ashi for ORCL...
+2025-05-02 22:20:00,314 - INFO - HA_Open: 151.27 = (prev_HA_O + prev_HA_C) / 2 = (151.28 + 151.25) / 2
+2025-05-02 22:20:00,317 - INFO - HA_Close: 151.4 = (O + H + L + C) / 4 = (151.28 + 151.55 + 151.26 + 151.52) / 4
+2025-05-02 22:20:00,317 - INFO - HA_High: 151.55 = max(H, HA_O, HA_C) = max(151.55, 151.27, 151.4)
+2025-05-02 22:20:00,317 - INFO - HA_Low: 151.26 = min(L, HA_O, HA_C) = min(151.26, 151.27, 151.4)
+2025-05-02 22:20:00,317 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR ORCL =====
+2025-05-02 22:20:00,322 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,322 - INFO - Previous Close: 151.25
+2025-05-02 22:20:00,324 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,324 - INFO - Current Close: 151.4
+2025-05-02 22:20:00,324 - INFO - Price Change: 0.15
+2025-05-02 22:20:00,324 - INFO - Gain: 0.15, Loss: 0
+2025-05-02 22:20:00,324 - INFO - Previous RSI: 51.66, Previous RS: 1.07
+2025-05-02 22:20:00,324 - INFO - Average Gain: 0.047
+2025-05-02 22:20:00,324 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,324 - INFO - RS = 1.22
+2025-05-02 22:20:00,331 - INFO - RSI = 100 - (100 / (1 + 1.22)) = 55.05
+2025-05-02 22:20:00,331 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,331 - INFO - RSI(100) = 62.06
+2025-05-02 22:20:00,331 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,331 - INFO - Current High: 151.55
+2025-05-02 22:20:00,331 - INFO - Current Low: 151.26
+2025-05-02 22:20:00,331 - INFO - Previous Close: 151.25
+2025-05-02 22:20:00,337 - INFO - TR1 = High - Low = 151.55 - 151.26 = 0.29
+2025-05-02 22:20:00,337 - INFO - TR2 = |High - Prev Close| = |151.55 - 151.25| = 0.3
+2025-05-02 22:20:00,339 - INFO - TR3 = |Low - Prev Close| = |151.26 - 151.25| = 0.01
+2025-05-02 22:20:00,340 - INFO - True Range = max(0.29, 0.3, 0.01) = 0.3
+2025-05-02 22:20:00,340 - INFO - ATR(1) = 0.3
+2025-05-02 22:20:00,340 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,340 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,340 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,340 - INFO - Highest High: 151.76 (from candle #734)
+2025-05-02 22:20:00,340 - INFO - Lowest Low: 150.96 (from candle #739)
+2025-05-02 22:20:00,340 - INFO - ATR Value: 0.3
+2025-05-02 22:20:00,340 - INFO - Chandelier Exit Long = 151.76 - 2 ª 0.3 = 151.16
+2025-05-02 22:20:00,347 - INFO - Chandelier Exit Short = 150.96 + 2 ª 0.3 = 151.56
+2025-05-02 22:20:00,349 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR ORCL =====
+
+2025-05-02 22:20:00,355 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for ORCL at $151.52 | RSI: 55.05/62.06 | CE: 151.16/151.56
+2025-05-02 22:20:00,355 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of ORCL at $151.26
+2025-05-02 22:20:00,364 - INFO - COIN Raw Candle - Open: 205.46, High: 205.88, Low: 205.37, Close: 205.84
+2025-05-02 22:20:00,366 - INFO - Converting to Heikin Ashi for COIN...
+2025-05-02 22:20:00,366 - INFO - HA_Open: 205.5 = (prev_HA_O + prev_HA_C) / 2 = (205.67 + 205.33) / 2
+2025-05-02 22:20:00,366 - INFO - HA_Close: 205.64 = (O + H + L + C) / 4 = (205.46 + 205.88 + 205.37 + 205.84) / 4
+2025-05-02 22:20:00,366 - INFO - HA_High: 205.88 = max(H, HA_O, HA_C) = max(205.88, 205.5, 205.64)
+2025-05-02 22:20:00,372 - INFO - HA_Low: 205.37 = min(L, HA_O, HA_C) = min(205.37, 205.5, 205.64)
+2025-05-02 22:20:00,373 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,373 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR COIN =====
+2025-05-02 22:20:00,373 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,373 - INFO - Previous Close: 205.33
+2025-05-02 22:20:00,373 - INFO - Current Close: 205.64
+2025-05-02 22:20:00,373 - INFO - Price Change: 0.31
+2025-05-02 22:20:00,373 - INFO - Gain: 0.31, Loss: 0
+2025-05-02 22:20:00,373 - INFO - Previous RSI: 37.62, Previous RS: 0.6
+2025-05-02 22:20:00,373 - INFO - Average Gain: 0.0356
+2025-05-02 22:20:00,380 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,381 - INFO - RS = 0.93
+2025-05-02 22:20:00,381 - INFO - RSI = 100 - (100 / (1 + 0.93)) = 48.08
+2025-05-02 22:20:00,383 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,383 - INFO - RSI(100) = 53.47
+2025-05-02 22:20:00,384 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,384 - INFO - Current High: 205.88
+2025-05-02 22:20:00,384 - INFO - Current Low: 205.37
+2025-05-02 22:20:00,384 - INFO - Previous Close: 205.33
+2025-05-02 22:20:00,384 - INFO - TR1 = High - Low = 205.88 - 205.37 = 0.51
+2025-05-02 22:20:00,384 - INFO - TR2 = |High - Prev Close| = |205.88 - 205.33| = 0.55
+2025-05-02 22:20:00,389 - INFO - TR3 = |Low - Prev Close| = |205.37 - 205.33| = 0.04
+2025-05-02 22:20:00,389 - INFO - True Range = max(0.51, 0.55, 0.04) = 0.55
+2025-05-02 22:20:00,389 - INFO - ATR(1) = 0.55
+2025-05-02 22:20:00,389 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,389 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,389 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,389 - INFO - Highest High: 207.55 (from candle #727)
+2025-05-02 22:20:00,389 - INFO - Lowest Low: 205.05 (from candle #739)
+2025-05-02 22:20:00,389 - INFO - ATR Value: 0.55
+2025-05-02 22:20:00,397 - INFO - Chandelier Exit Long = 207.55 - 2 ª 0.55 = 206.45
+2025-05-02 22:20:00,397 - INFO - Chandelier Exit Short = 205.05 + 2 ª 0.55 = 206.15
+2025-05-02 22:20:00,399 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR COIN =====
+
+2025-05-02 22:20:00,406 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for COIN at $205.84 | RSI: 48.08/53.47 | CE: 206.45/206.15
+2025-05-02 22:20:00,406 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of COIN at $205.37
+2025-05-02 22:20:00,414 - INFO - CVX Raw Candle - Open: 138.11, High: 138.25, Low: 138.09, Close: 138.19
+2025-05-02 22:20:00,414 - INFO - Converting to Heikin Ashi for CVX...
+2025-05-02 22:20:00,416 - INFO - HA_Open: 138.07 = (prev_HA_O + prev_HA_C) / 2 = (138.06 + 138.09) / 2
+2025-05-02 22:20:00,416 - INFO - HA_Close: 138.16 = (O + H + L + C) / 4 = (138.11 + 138.25 + 138.09 + 138.19) / 4
+2025-05-02 22:20:00,416 - INFO - HA_High: 138.25 = max(H, HA_O, HA_C) = max(138.25, 138.07, 138.16)
+2025-05-02 22:20:00,421 - INFO - HA_Low: 138.07 = min(L, HA_O, HA_C) = min(138.09, 138.07, 138.16)
+2025-05-02 22:20:00,422 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR CVX =====
+2025-05-02 22:20:00,422 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,422 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,422 - INFO - Previous Close: 138.09
+2025-05-02 22:20:00,422 - INFO - Current Close: 138.16
+2025-05-02 22:20:00,422 - INFO - Price Change: 0.07
+2025-05-02 22:20:00,422 - INFO - Gain: 0.07, Loss: 0
+2025-05-02 22:20:00,422 - INFO - Previous RSI: 51.98, Previous RS: 1.08
+2025-05-02 22:20:00,422 - INFO - Average Gain: 0.0444
+2025-05-02 22:20:00,422 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,429 - INFO - RS = 1.16
+2025-05-02 22:20:00,429 - INFO - RSI = 100 - (100 / (1 + 1.16)) = 53.6
+2025-05-02 22:20:00,429 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,429 - INFO - RSI(100) = 53.72
+2025-05-02 22:20:00,429 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,429 - INFO - Current High: 138.25
+2025-05-02 22:20:00,435 - INFO - Current Low: 138.07
+2025-05-02 22:20:00,435 - INFO - Previous Close: 138.09
+2025-05-02 22:20:00,435 - INFO - TR1 = High - Low = 138.25 - 138.07 = 0.18
+2025-05-02 22:20:00,435 - INFO - TR2 = |High - Prev Close| = |138.25 - 138.09| = 0.16
+2025-05-02 22:20:00,438 - INFO - TR3 = |Low - Prev Close| = |138.07 - 138.09| = 0.02
+2025-05-02 22:20:00,438 - INFO - True Range = max(0.18, 0.16, 0.02) = 0.18
+2025-05-02 22:20:00,438 - INFO - ATR(1) = 0.18
+2025-05-02 22:20:00,438 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,438 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,438 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,438 - INFO - Highest High: 138.57 (from candle #732)
+2025-05-02 22:20:00,438 - INFO - Lowest Low: 137.77 (from candle #722)
+2025-05-02 22:20:00,438 - INFO - ATR Value: 0.18
+2025-05-02 22:20:00,438 - INFO - Chandelier Exit Long = 138.57 - 2 ª 0.18 = 138.21
+2025-05-02 22:20:00,446 - INFO - Chandelier Exit Short = 137.77 + 2 ª 0.18 = 138.13
+2025-05-02 22:20:00,446 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR CVX =====
+
+2025-05-02 22:20:00,454 - INFO - PYPL Raw Candle - Open: 67.44, High: 67.61, Low: 67.44, Close: 67.61
+2025-05-02 22:20:00,454 - INFO - Converting to Heikin Ashi for PYPL...
+2025-05-02 22:20:00,454 - INFO - HA_Open: 67.43 = (prev_HA_O + prev_HA_C) / 2 = (67.44 + 67.43) / 2
+2025-05-02 22:20:00,454 - INFO - HA_Close: 67.53 = (O + H + L + C) / 4 = (67.44 + 67.61 + 67.44 + 67.61) / 4
+2025-05-02 22:20:00,454 - INFO - HA_High: 67.61 = max(H, HA_O, HA_C) = max(67.61, 67.43, 67.53)
+2025-05-02 22:20:00,454 - INFO - HA_Low: 67.43 = min(L, HA_O, HA_C) = min(67.44, 67.43, 67.53)
+2025-05-02 22:20:00,463 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR PYPL =====
+2025-05-02 22:20:00,463 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,463 - INFO - Previous Close: 67.43
+2025-05-02 22:20:00,463 - INFO - Current Close: 67.53
+2025-05-02 22:20:00,463 - INFO - Price Change: 0.1
+2025-05-02 22:20:00,463 - INFO - Gain: 0.1, Loss: 0
+2025-05-02 22:20:00,463 - INFO - Previous RSI: 62.05, Previous RS: 1.63
+2025-05-02 22:20:00,463 - INFO - Average Gain: 0.0668
+2025-05-02 22:20:00,463 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,463 - INFO - RS = 1.74
+2025-05-02 22:20:00,463 - INFO - RSI = 100 - (100 / (1 + 1.74)) = 63.49
+2025-05-02 22:20:00,471 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,471 - INFO - RSI(100) = 60.18
+2025-05-02 22:20:00,471 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,471 - INFO - Current High: 67.61
+2025-05-02 22:20:00,471 - INFO - Current Low: 67.43
+2025-05-02 22:20:00,471 - INFO - Previous Close: 67.43
+2025-05-02 22:20:00,471 - INFO - TR1 = High - Low = 67.61 - 67.43 = 0.18
+2025-05-02 22:20:00,471 - INFO - TR2 = |High - Prev Close| = |67.61 - 67.43| = 0.18
+2025-05-02 22:20:00,471 - INFO - TR3 = |Low - Prev Close| = |67.43 - 67.43| = 0.0
+2025-05-02 22:20:00,471 - INFO - True Range = max(0.18, 0.18, 0.0) = 0.18
+2025-05-02 22:20:00,471 - INFO - ATR(1) = 0.18
+2025-05-02 22:20:00,471 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,479 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,479 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,479 - INFO - Highest High: 67.76 (from candle #735)
+2025-05-02 22:20:00,479 - INFO - Lowest Low: 66.91 (from candle #723)
+2025-05-02 22:20:00,482 - INFO - ATR Value: 0.18
+2025-05-02 22:20:00,482 - INFO - Chandelier Exit Long = 67.76 - 2 ª 0.18 = 67.4
+2025-05-02 22:20:00,482 - INFO - Chandelier Exit Short = 66.91 + 2 ª 0.18 = 67.27
+2025-05-02 22:20:00,482 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR PYPL =====
+
+2025-05-02 22:20:00,496 - INFO - SIGNAL: SIGNAL: LONG SIGNAL for PYPL at $67.61 | RSI: 63.49/60.18 | CE: 67.40/67.27
+2025-05-02 22:20:00,496 - INFO - ORDER: ORDER: ENTRY LONG STOP LIMIT 100 shares of PYPL at $67.61
+2025-05-02 22:20:00,496 - INFO - SCHW Raw Candle - Open: 83.25, High: 83.33, Low: 83.25, Close: 83.31
+2025-05-02 22:20:00,499 - INFO - Converting to Heikin Ashi for SCHW...
+2025-05-02 22:20:00,501 - INFO - HA_Open: 83.21 = (prev_HA_O + prev_HA_C) / 2 = (83.19 + 83.23) / 2
+2025-05-02 22:20:00,501 - INFO - HA_Close: 83.28 = (O + H + L + C) / 4 = (83.25 + 83.33 + 83.25 + 83.31) / 4
+2025-05-02 22:20:00,501 - INFO - HA_High: 83.33 = max(H, HA_O, HA_C) = max(83.33, 83.21, 83.28)
+2025-05-02 22:20:00,504 - INFO - HA_Low: 83.21 = min(L, HA_O, HA_C) = min(83.25, 83.21, 83.28)
+2025-05-02 22:20:00,504 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR SCHW =====
+2025-05-02 22:20:00,504 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,504 - INFO - Previous Close: 83.23
+2025-05-02 22:20:00,504 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,504 - INFO - Current Close: 83.28
+2025-05-02 22:20:00,504 - INFO - Price Change: 0.05
+2025-05-02 22:20:00,504 - INFO - Gain: 0.05, Loss: 0
+2025-05-02 22:20:00,504 - INFO - Previous RSI: 56.99, Previous RS: 1.33
+2025-05-02 22:20:00,504 - INFO - Average Gain: 0.0529
+2025-05-02 22:20:00,504 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,513 - INFO - RS = 1.38
+2025-05-02 22:20:00,513 - INFO - RSI = 100 - (100 / (1 + 1.38)) = 57.94
+2025-05-02 22:20:00,514 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,514 - INFO - RSI(100) = 59.58
+2025-05-02 22:20:00,514 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,517 - INFO - Current High: 83.33
+2025-05-02 22:20:00,517 - INFO - Current Low: 83.21
+2025-05-02 22:20:00,517 - INFO - Previous Close: 83.23
+2025-05-02 22:20:00,517 - INFO - TR1 = High - Low = 83.33 - 83.21 = 0.12
+2025-05-02 22:20:00,521 - INFO - TR2 = |High - Prev Close| = |83.33 - 83.23| = 0.1
+2025-05-02 22:20:00,521 - INFO - TR3 = |Low - Prev Close| = |83.21 - 83.23| = 0.02
+2025-05-02 22:20:00,521 - INFO - True Range = max(0.12, 0.1, 0.02) = 0.12
+2025-05-02 22:20:00,521 - INFO - ATR(1) = 0.12
+2025-05-02 22:20:00,521 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,521 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,521 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,521 - INFO - Highest High: 83.42 (from candle #734)
+2025-05-02 22:20:00,521 - INFO - Lowest Low: 82.79 (from candle #722)
+2025-05-02 22:20:00,521 - INFO - ATR Value: 0.12
+2025-05-02 22:20:00,529 - INFO - Chandelier Exit Long = 83.42 - 2 ª 0.12 = 83.18
+2025-05-02 22:20:00,529 - INFO - Chandelier Exit Short = 82.79 + 2 ª 0.12 = 83.03
+2025-05-02 22:20:00,529 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR SCHW =====
+
+2025-05-02 22:20:00,538 - INFO - SHOP Raw Candle - Open: 98.91, High: 99.01, Low: 98.79, Close: 99.01
+2025-05-02 22:20:00,538 - INFO - Converting to Heikin Ashi for SHOP...
+2025-05-02 22:20:00,538 - INFO - HA_Open: 98.92 = (prev_HA_O + prev_HA_C) / 2 = (98.97 + 98.87) / 2
+2025-05-02 22:20:00,538 - INFO - HA_Close: 98.93 = (O + H + L + C) / 4 = (98.91 + 99.01 + 98.79 + 99.01) / 4
+2025-05-02 22:20:00,538 - INFO - HA_High: 99.01 = max(H, HA_O, HA_C) = max(99.01, 98.92, 98.93)
+2025-05-02 22:20:00,545 - INFO - HA_Low: 98.79 = min(L, HA_O, HA_C) = min(98.79, 98.92, 98.93)
+2025-05-02 22:20:00,545 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR SHOP =====
+2025-05-02 22:20:00,545 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,545 - INFO - Previous Close: 98.87
+2025-05-02 22:20:00,549 - INFO - Current Close: 98.93
+2025-05-02 22:20:00,549 - INFO - Price Change: 0.06
+2025-05-02 22:20:00,549 - INFO - Gain: 0.06, Loss: 0
+2025-05-02 22:20:00,549 - INFO - Previous RSI: 43.5, Previous RS: 0.77
+2025-05-02 22:20:00,553 - INFO - Average Gain: 0.032
+2025-05-02 22:20:00,553 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,553 - INFO - RS = 0.83
+2025-05-02 22:20:00,553 - INFO - RSI = 100 - (100 / (1 + 0.83)) = 45.42
+2025-05-02 22:20:00,553 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,553 - INFO - RSI(100) = 53.9
+2025-05-02 22:20:00,553 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,553 - INFO - Current High: 99.01
+2025-05-02 22:20:00,553 - INFO - Current Low: 98.79
+2025-05-02 22:20:00,553 - INFO - Previous Close: 98.87
+2025-05-02 22:20:00,553 - INFO - TR1 = High - Low = 99.01 - 98.79 = 0.22
+2025-05-02 22:20:00,553 - INFO - TR2 = |High - Prev Close| = |99.01 - 98.87| = 0.14
+2025-05-02 22:20:00,562 - INFO - TR3 = |Low - Prev Close| = |98.79 - 98.87| = 0.08
+2025-05-02 22:20:00,562 - INFO - True Range = max(0.22, 0.14, 0.08) = 0.22
+2025-05-02 22:20:00,562 - INFO - ATR(1) = 0.22
+2025-05-02 22:20:00,562 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,562 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,562 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,562 - INFO - Highest High: 99.86 (from candle #726)
+2025-05-02 22:20:00,562 - INFO - Lowest Low: 98.77 (from candle #741)
+2025-05-02 22:20:00,562 - INFO - ATR Value: 0.22
+2025-05-02 22:20:00,562 - INFO - Chandelier Exit Long = 99.86 - 2 ª 0.22 = 99.42
+2025-05-02 22:20:00,570 - INFO - Chandelier Exit Short = 98.77 + 2 ª 0.22 = 99.21
+2025-05-02 22:20:00,570 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR SHOP =====
+
+2025-05-02 22:20:00,578 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for SHOP at $99.01 | RSI: 45.42/53.90 | CE: 99.42/99.21
+2025-05-02 22:20:00,583 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of SHOP at $98.79
+2025-05-02 22:20:00,583 - INFO - BABA Raw Candle - Open: 125.89, High: 125.97, Low: 125.88, Close: 125.97
+2025-05-02 22:20:00,583 - INFO - Converting to Heikin Ashi for BABA...
+2025-05-02 22:20:00,587 - INFO - HA_Open: 125.85 = (prev_HA_O + prev_HA_C) / 2 = (125.83 + 125.87) / 2
+2025-05-02 22:20:00,587 - INFO - HA_Close: 125.93 = (O + H + L + C) / 4 = (125.89 + 125.97 + 125.88 + 125.97) / 4
+2025-05-02 22:20:00,587 - INFO - HA_High: 125.97 = max(H, HA_O, HA_C) = max(125.97, 125.85, 125.93)
+2025-05-02 22:20:00,587 - INFO - HA_Low: 125.85 = min(L, HA_O, HA_C) = min(125.88, 125.85, 125.93)
+2025-05-02 22:20:00,587 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR BABA =====
+2025-05-02 22:20:00,587 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,587 - INFO - Previous Close: 125.87
+2025-05-02 22:20:00,587 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,587 - INFO - Current Close: 125.93
+2025-05-02 22:20:00,587 - INFO - Price Change: 0.06
+2025-05-02 22:20:00,595 - INFO - Gain: 0.06, Loss: 0
+2025-05-02 22:20:00,595 - INFO - Previous RSI: 59.62, Previous RS: 1.48
+2025-05-02 22:20:00,595 - INFO - Average Gain: 0.0591
+2025-05-02 22:20:00,595 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,595 - INFO - RS = 1.54
+2025-05-02 22:20:00,599 - INFO - RSI = 100 - (100 / (1 + 1.54)) = 60.61
+2025-05-02 22:20:00,599 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,601 - INFO - RSI(100) = 63.99
+2025-05-02 22:20:00,601 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,604 - INFO - Current High: 125.97
+2025-05-02 22:20:00,604 - INFO - Current Low: 125.85
+2025-05-02 22:20:00,604 - INFO - Previous Close: 125.87
+2025-05-02 22:20:00,604 - INFO - TR1 = High - Low = 125.97 - 125.85 = 0.12
+2025-05-02 22:20:00,604 - INFO - TR2 = |High - Prev Close| = |125.97 - 125.87| = 0.1
+2025-05-02 22:20:00,604 - INFO - TR3 = |Low - Prev Close| = |125.85 - 125.87| = 0.02
+2025-05-02 22:20:00,604 - INFO - True Range = max(0.12, 0.1, 0.02) = 0.12
+2025-05-02 22:20:00,604 - INFO - ATR(1) = 0.12
+2025-05-02 22:20:00,604 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,611 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,612 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,612 - INFO - Highest High: 126.16 (from candle #724)
+2025-05-02 22:20:00,612 - INFO - Lowest Low: 125.67 (from candle #722)
+2025-05-02 22:20:00,612 - INFO - ATR Value: 0.12
+2025-05-02 22:20:00,612 - INFO - Chandelier Exit Long = 126.16 - 2 ª 0.12 = 125.92
+2025-05-02 22:20:00,612 - INFO - Chandelier Exit Short = 125.67 + 2 ª 0.12 = 125.91
+2025-05-02 22:20:00,616 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR BABA =====
+
+2025-05-02 22:20:00,628 - INFO - DIS Raw Candle - Open: 92.65, High: 92.76, Low: 92.63, Close: 92.76
+2025-05-02 22:20:00,629 - INFO - Converting to Heikin Ashi for DIS...
+2025-05-02 22:20:00,629 - INFO - HA_Open: 92.69 = (prev_HA_O + prev_HA_C) / 2 = (92.73 + 92.66) / 2
+2025-05-02 22:20:00,629 - INFO - HA_Close: 92.7 = (O + H + L + C) / 4 = (92.65 + 92.76 + 92.63 + 92.76) / 4
+2025-05-02 22:20:00,629 - INFO - HA_High: 92.76 = max(H, HA_O, HA_C) = max(92.76, 92.69, 92.7)
+2025-05-02 22:20:00,636 - INFO - HA_Low: 92.63 = min(L, HA_O, HA_C) = min(92.63, 92.69, 92.7)
+2025-05-02 22:20:00,637 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR DIS =====
+2025-05-02 22:20:00,637 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,637 - INFO - Previous Close: 92.66
+2025-05-02 22:20:00,637 - INFO - Current Close: 92.7
+2025-05-02 22:20:00,637 - INFO - Price Change: 0.04
+2025-05-02 22:20:00,637 - INFO - Gain: 0.04, Loss: 0
+2025-05-02 22:20:00,637 - INFO - Previous RSI: 48.78, Previous RS: 0.95
+2025-05-02 22:20:00,637 - INFO - Average Gain: 0.0382
+2025-05-02 22:20:00,637 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,637 - INFO - RS = 0.99
+2025-05-02 22:20:00,637 - INFO - RSI = 100 - (100 / (1 + 0.99)) = 49.85
+2025-05-02 22:20:00,645 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,645 - INFO - RSI(100) = 57.01
+2025-05-02 22:20:00,645 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,645 - INFO - Current High: 92.76
+2025-05-02 22:20:00,645 - INFO - Current Low: 92.63
+2025-05-02 22:20:00,645 - INFO - Previous Close: 92.66
+2025-05-02 22:20:00,645 - INFO - TR1 = High - Low = 92.76 - 92.63 = 0.13
+2025-05-02 22:20:00,645 - INFO - TR2 = |High - Prev Close| = |92.76 - 92.66| = 0.1
+2025-05-02 22:20:00,645 - INFO - TR3 = |Low - Prev Close| = |92.63 - 92.66| = 0.03
+2025-05-02 22:20:00,645 - INFO - True Range = max(0.13, 0.1, 0.03) = 0.13
+2025-05-02 22:20:00,653 - INFO - ATR(1) = 0.13
+2025-05-02 22:20:00,653 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,653 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,653 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,653 - INFO - Highest High: 93.16 (from candle #734)
+2025-05-02 22:20:00,653 - INFO - Lowest Low: 92.62 (from candle #723)
+2025-05-02 22:20:00,653 - INFO - ATR Value: 0.13
+2025-05-02 22:20:00,653 - INFO - Chandelier Exit Long = 93.16 - 2 ª 0.13 = 92.9
+2025-05-02 22:20:00,653 - INFO - Chandelier Exit Short = 92.62 + 2 ª 0.13 = 92.88
+2025-05-02 22:20:00,661 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR DIS =====
+
+2025-05-02 22:20:00,669 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for DIS at $92.76 | RSI: 49.85/57.01 | CE: 92.90/92.88
+2025-05-02 22:20:00,669 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of DIS at $92.63
+2025-05-02 22:20:00,669 - INFO - DAL Raw Candle - Open: 44.19, High: 44.29, Low: 44.18, Close: 44.22
+2025-05-02 22:20:00,669 - INFO - Converting to Heikin Ashi for DAL...
+2025-05-02 22:20:00,669 - INFO - HA_Open: 44.26 = (prev_HA_O + prev_HA_C) / 2 = (44.31 + 44.22) / 2
+2025-05-02 22:20:00,669 - INFO - HA_Close: 44.22 = (O + H + L + C) / 4 = (44.19 + 44.29 + 44.18 + 44.22) / 4
+2025-05-02 22:20:00,669 - INFO - HA_High: 44.29 = max(H, HA_O, HA_C) = max(44.29, 44.26, 44.22)
+2025-05-02 22:20:00,677 - INFO - HA_Low: 44.18 = min(L, HA_O, HA_C) = min(44.18, 44.26, 44.22)
+2025-05-02 22:20:00,677 - INFO - 
+===== TECHNICAL INDICATOR CALCULATION FOR DAL =====
+2025-05-02 22:20:00,677 - INFO - Updating RSI(25)...
+2025-05-02 22:20:00,677 - INFO - Previous Close: 44.22
+2025-05-02 22:20:00,677 - INFO - Current Close: 44.22
+2025-05-02 22:20:00,677 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,682 - INFO - Price Change: 0.0
+2025-05-02 22:20:00,682 - INFO - Gain: 0, Loss: 0
+2025-05-02 22:20:00,686 - INFO - Previous RSI: 49.34, Previous RS: 0.97
+2025-05-02 22:20:00,686 - INFO - Average Gain: 0.0374
+2025-05-02 22:20:00,686 - INFO - Average Loss: 0.0384
+2025-05-02 22:20:00,686 - INFO - RS = 0.97
+2025-05-02 22:20:00,686 - INFO - RSI = 100 - (100 / (1 + 0.97)) = 49.34
+2025-05-02 22:20:00,686 - INFO - Updating RSI(100)...
+2025-05-02 22:20:00,686 - INFO - RSI(100) = 58.15
+2025-05-02 22:20:00,686 - INFO - 
+Calculating ATR(1)...
+2025-05-02 22:20:00,686 - INFO - Current High: 44.29
+2025-05-02 22:20:00,686 - INFO - Current Low: 44.18
+2025-05-02 22:20:00,686 - INFO - Previous Close: 44.22
+2025-05-02 22:20:00,686 - INFO - TR1 = High - Low = 44.29 - 44.18 = 0.11
+2025-05-02 22:20:00,694 - INFO - TR2 = |High - Prev Close| = |44.29 - 44.22| = 0.07
+2025-05-02 22:20:00,694 - INFO - TR3 = |Low - Prev Close| = |44.18 - 44.22| = 0.04
+2025-05-02 22:20:00,694 - INFO - True Range = max(0.11, 0.07, 0.04) = 0.11
+2025-05-02 22:20:00,694 - INFO - ATR(1) = 0.11
+2025-05-02 22:20:00,694 - INFO - 
+Calculating Chandelier Exit...
+2025-05-02 22:20:00,694 - INFO - Using ATR Period = 1, ATR Multiplier = 2
+2025-05-02 22:20:00,694 - INFO - Looking back 22 periods to find highest high and lowest low
+2025-05-02 22:20:00,694 - INFO - Highest High: 44.72 (from candle #728)
+2025-05-02 22:20:00,694 - INFO - Lowest Low: 44.18 (from candle #743)
+2025-05-02 22:20:00,694 - INFO - ATR Value: 0.11
+2025-05-02 22:20:00,702 - INFO - Chandelier Exit Long = 44.72 - 2 ª 0.11 = 44.5
+2025-05-02 22:20:00,702 - INFO - Chandelier Exit Short = 44.18 + 2 ª 0.11 = 44.4
+2025-05-02 22:20:00,702 - INFO - ===== END TECHNICAL INDICATOR CALCULATION FOR DAL =====
+
+2025-05-02 22:20:00,711 - INFO - Canceling pending SHORT order for DAL - timed out
+2025-05-02 22:20:00,719 - INFO - SIGNAL: SIGNAL: SHORT SIGNAL for DAL at $44.22 | RSI: 49.34/58.15 | CE: 44.50/44.40
+2025-05-02 22:20:00,719 - INFO - ORDER: ORDER: ENTRY SHORT STOP LIMIT 100 shares of DAL at $44.18
+2025-05-02 22:20:00,719 - INFO - 
+===== HEIKIN ASHI CALCULATION VISUALIZATION FOR NVDA =====
+2025-05-02 22:20:00,719 - INFO - RAW OHLC DATA (Standard Candles):
+2025-05-02 22:20:00,719 - INFO - Index   Open        High        Low         Close       
+2025-05-02 22:20:00,719 - INFO - --------------------------------------------------------
+2025-05-02 22:20:00,719 - INFO - 734     113.95      116.24      113.64      115.34      
+2025-05-02 22:20:00,727 - INFO - 735     114.1       115.87      114.06      115.01      
+2025-05-02 22:20:00,727 - INFO - 736     113.42      116.3       113.38      115.04      
+2025-05-02 22:20:00,727 - INFO - 737     113.79      115.66      113.26      114.8       
+2025-05-02 22:20:00,727 - INFO - 738     113.71      115.21      113.1       114.37      
+2025-05-02 22:20:00,731 - INFO - 739     113.41      115.31      113.69      114.1       
+2025-05-02 22:20:00,732 - INFO - 740     113.29      115.16      113.17      114.73      
+2025-05-02 22:20:00,735 - INFO - 741     113.91      115.13      113.21      114.37      
+2025-05-02 22:20:00,735 - INFO - 742     113.27      115.72      113.62      114.17      
+2025-05-02 22:20:00,738 - INFO - 743     113.28      115.49      113.15      113.98      
+2025-05-02 22:20:00,739 - INFO - 
+HEIKIN ASHI CONVERSION:
+2025-05-02 22:20:00,739 - INFO - Index   HA Open     HA High     HA Low      HA Close    Formula Used                  
+2025-05-02 22:20:00,739 - INFO - --------------------------------------------------------------------------------
+2025-05-02 22:20:00,739 - INFO - 734     114.81      115.03      114.81      114.94      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,739 - INFO - 735     114.87      114.93      114.67      114.82      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,744 - INFO - 736     114.85      114.85      114.4       114.59      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,744 - ERROR - Error 10147: OrderId 1 that needs to be cancelled is not found.
+2025-05-02 22:20:00,744 - INFO - 737     114.72      114.72      114.33      114.46      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,744 - INFO - 738     114.59      114.59      114.37      114.49      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,744 - INFO - 739     114.54      114.54      114.27      114.41      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,744 - INFO - 740     114.47      114.53      114.24      114.41      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,749 - INFO - 741     114.44      114.51      114.22      114.37      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,754 - INFO - 742     114.4       114.4       114.25      114.29      HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,756 - INFO - 743     114.35      114.52      114.3       114.4       HA_O=(prev_HA_O+prev_HA_C)/2  
+2025-05-02 22:20:00,756 - INFO - 
+TECHNICAL INDICATORS:
+2025-05-02 22:20:00,756 - INFO - RSI(25): 49.41
+2025-05-02 22:20:00,756 - INFO - RSI(100): 55.93
+2025-05-02 22:20:00,756 - INFO - ATR(1): 0.23
+2025-05-02 22:20:00,756 - INFO - 
+CHANDELIER EXIT CALCULATION:
+2025-05-02 22:20:00,756 - INFO - ATR Period: 1, ATR Multiplier: 2
+2025-05-02 22:20:00,760 - INFO - Chandelier Exit Long: 114.57 = Max High - (2 ª ATR)
+2025-05-02 22:20:00,760 - INFO - Chandelier Exit Short: 114.68 = Min Low + (2 ª ATR)
+2025-05-02 22:20:00,760 - INFO - 
+TRADING SIGNAL ASSESSMENT:
+2025-05-02 22:20:00,760 - INFO - LONG Signal Conditions:
+2025-05-02 22:20:00,794 - INFO - 
+SHORT Signal Conditions:
+2025-05-02 22:20:00,819 - INFO - ===== END VISUALIZATION FOR NVDA =====
+
+2025-05-02 22:20:00,819 - ERROR - Error 10268: The 'EtradeOnly' order attribute is not supported.
+2025-05-02 22:20:00,819 - INFO - Next candle check scheduled for 15:25:00 (299 seconds from now)
+2025-05-02 22:20:02,738 - INFO - No active positions
+2025-05-02 22:20:07,813 - INFO - No active positions
+2025-05-02 22:20:12,929 - INFO - No active positions
+2025-05-02 22:20:18,028 - INFO - No active positions
+2025-05-02 22:20:23,103 - INFO - No active positions
+2025-05-02 22:20:28,175 - INFO - No active positions
+2025-05-02 22:20:33,249 - INFO - No active positions
+2025-05-02 22:20:38,354 - INFO - No active positions
+2025-05-02 22:20:43,454 - INFO - No active positions
+2025-05-02 22:20:48,542 - INFO - No active positions
+2025-05-02 22:20:53,633 - INFO - No active positions
+2025-05-02 22:20:58,727 - INFO - No active positions
+2025-05-02 22:21:03,807 - INFO - No active positions
+2025-05-02 22:21:08,912 - INFO - No active positions
+2025-05-02 22:21:14,256 - INFO - No active positions
+2025-05-02 22:21:19,332 - INFO - No active positions
+2025-05-02 22:21:24,394 - INFO - No active positions
+2025-05-02 22:21:29,492 - INFO - No active positions
+2025-05-02 22:21:34,599 - INFO - No active positions
+2025-05-02 22:21:39,701 - INFO - No active positions
+2025-05-02 22:21:45,950 - INFO - No active positions
+2025-05-02 22:58:20,913 - ERROR - Error 1100: Connectivity between IBKR and TWS has been lost.
+2025-05-02 22:58:21,331 - ERROR - Error 2103: Market data farm connection is broken:usfarm
+2025-05-02 22:58:24,793 - INFO - No active positions
+2025-05-02 22:58:25,725 - ERROR - Error 2157: Sec-def data farm connection is broken:secdefil
+2025-05-02 22:58:29,845 - INFO - No active positions
+2025-05-02 22:58:34,935 - INFO - No active positions
+2025-05-02 22:58:40,027 - INFO - No active positions
+2025-05-02 22:58:45,124 - INFO - No active positions
+2025-05-02 22:58:50,204 - INFO - No active positions
+2025-05-02 22:58:55,272 - INFO - No active positions
+2025-05-02 22:58:56,183 - ERROR - Error 1102: Connectivity between IBKR and TWS has been restored - data maintained. The following farms are connected: usfarm; secdefil. The following farms are not connected: ushmds.
+2025-05-02 22:59:00,320 - INFO - No active positions
+2025-05-02 22:59:05,391 - INFO - No active positions
